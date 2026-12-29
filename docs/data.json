@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "prev_updated": "2026-12-25",
+ "updated": "2026-12-29",
+ "prev_updated": "2026-12-28",
  "period": "Nov~Dec",
  "universe": "S&P 500 + Nasdaq-100",
  "count": 519,
@@ -8,7 +8,7 @@
   {
    "rank": 1,
    "ticker": "AMZN",
-   "mcap": 29650.71,
+   "mcap": 29632.33,
    "sbuy": 28,
    "buy": 91,
    "hold": 6,
@@ -16,14 +16,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 274.21,
+   "price": 274.04,
    "tp": 327.2,
-   "upside": 19.3
+   "upside": 19.4
   },
   {
    "rank": 2,
    "ticker": "MSFT",
-   "mcap": 34652.85,
+   "mcap": 34437.49,
    "sbuy": 28,
    "buy": 82,
    "hold": 6,
@@ -31,14 +31,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 466.63,
+   "price": 463.73,
    "tp": 635.32,
-   "upside": 36.2
+   "upside": 37.0
   },
   {
    "rank": 3,
    "ticker": "GOOGL",
-   "mcap": 36010.36,
+   "mcap": 35672.27,
    "sbuy": 22,
    "buy": 86,
    "hold": 13,
@@ -46,14 +46,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 292.91,
+   "price": 290.16,
    "tp": 391.76,
-   "upside": 33.7
+   "upside": 35.0
   },
   {
    "rank": 4,
    "ticker": "GOOG",
-   "mcap": 35554.25,
+   "mcap": 35131.34,
    "sbuy": 22,
    "buy": 86,
    "hold": 15,
@@ -61,14 +61,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 289.2,
-   "tp": 389.2,
-   "upside": 34.6
+   "price": 285.76,
+   "tp": 389.87,
+   "upside": 36.4
   },
   {
    "rank": 5,
    "ticker": "NVDA",
-   "mcap": 34039.2,
+   "mcap": 34044.0,
    "sbuy": 22,
    "buy": 79,
    "hold": 24,
@@ -76,14 +76,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 141.83,
+   "price": 141.85,
    "tp": 233.39,
-   "upside": 64.6
+   "upside": 64.5
   },
   {
    "rank": 6,
    "ticker": "FSLR",
-   "mcap": 160.99,
+   "mcap": 161.19,
    "sbuy": 22,
    "buy": 36,
    "hold": 12,
@@ -91,14 +91,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 149.78,
+   "price": 149.97,
    "tp": 239.57,
-   "upside": 59.9
+   "upside": 59.7
   },
   {
    "rank": 7,
    "ticker": "META",
-   "mcap": 18836.69,
+   "mcap": 18637.81,
    "sbuy": 21,
    "buy": 91,
    "hold": 11,
@@ -106,14 +106,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 736.89,
+   "price": 729.11,
    "tp": 840.88,
-   "upside": 14.1
+   "upside": 15.3
   },
   {
    "rank": 8,
    "ticker": "DDOG",
-   "mcap": 710.64,
+   "mcap": 702.34,
    "sbuy": 21,
    "buy": 70,
    "hold": 5,
@@ -121,14 +121,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 196.83,
+   "price": 194.53,
    "tp": 267.51,
-   "upside": 35.9
+   "upside": 37.5
   },
   {
    "rank": 9,
    "ticker": "SHOP",
-   "mcap": 2315.61,
+   "mcap": 2252.31,
    "sbuy": 21,
    "buy": 64,
    "hold": 23,
@@ -136,14 +136,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 179.99,
+   "price": 175.07,
    "tp": 177.72,
-   "upside": -1.3
+   "upside": 1.5
   },
   {
    "rank": 10,
    "ticker": "PANW",
-   "mcap": 4112.8,
+   "mcap": 4105.9,
    "sbuy": 20,
    "buy": 69,
    "hold": 20,
@@ -151,14 +151,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 500.95,
+   "price": 500.11,
    "tp": 436.18,
-   "upside": -12.9
+   "upside": -12.8
   },
   {
    "rank": 11,
    "ticker": "XYZ",
-   "mcap": 449.46,
+   "mcap": 452.12,
    "sbuy": 20,
    "buy": 61,
    "hold": 19,
@@ -166,14 +166,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 74.35,
+   "price": 74.79,
    "tp": 101.23,
-   "upside": 36.2
+   "upside": 35.4
   },
   {
    "rank": 12,
    "ticker": "WMT",
-   "mcap": 9875.12,
+   "mcap": 9845.03,
    "sbuy": 20,
    "buy": 57,
    "hold": 10,
@@ -181,14 +181,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 124.71,
+   "price": 124.33,
    "tp": 136.52,
-   "upside": 9.5
+   "upside": 9.8
   },
   {
    "rank": 13,
    "ticker": "NOW",
-   "mcap": 833.03,
+   "mcap": 826.39,
    "sbuy": 19,
    "buy": 69,
    "hold": 5,
@@ -196,14 +196,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 80.26,
+   "price": 79.62,
    "tp": 147.78,
-   "upside": 84.1
+   "upside": 85.6
   },
   {
    "rank": 14,
    "ticker": "UBER",
-   "mcap": 1259.24,
+   "mcap": 1242.7,
    "sbuy": 19,
    "buy": 63,
    "hold": 16,
@@ -211,14 +211,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 61.67,
+   "price": 60.86,
    "tp": 94.67,
-   "upside": 53.5
+   "upside": 55.6
   },
   {
    "rank": 15,
    "ticker": "MA",
-   "mcap": 5971.83,
+   "mcap": 5941.51,
    "sbuy": 18,
    "buy": 58,
    "hold": 8,
@@ -226,14 +226,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 685.49,
+   "price": 682.01,
    "tp": 734.78,
-   "upside": 7.2
+   "upside": 7.7
   },
   {
    "rank": 16,
    "ticker": "V",
-   "mcap": 8341.06,
+   "mcap": 8334.91,
    "sbuy": 18,
    "buy": 56,
    "hold": 8,
@@ -241,14 +241,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 447.41,
+   "price": 447.08,
    "tp": 462.66,
-   "upside": 3.4
+   "upside": 3.5
   },
   {
    "rank": 17,
    "ticker": "OKTA",
-   "mcap": 403.24,
+   "mcap": 404.12,
    "sbuy": 18,
    "buy": 49,
    "hold": 19,
@@ -256,14 +256,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 230.47,
+   "price": 230.97,
    "tp": 227.57,
-   "upside": -1.3
+   "upside": -1.5
   },
   {
    "rank": 18,
    "ticker": "ANET",
-   "mcap": 2963.18,
+   "mcap": 2965.08,
    "sbuy": 18,
    "buy": 42,
    "hold": 0,
@@ -271,14 +271,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 234.54,
+   "price": 234.69,
    "tp": 249.65,
    "upside": 6.4
   },
   {
    "rank": 19,
    "ticker": "TMUS",
-   "mcap": 1831.38,
+   "mcap": 1814.0,
    "sbuy": 18,
    "buy": 30,
    "hold": 7,
@@ -286,14 +286,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 172.89,
+   "price": 171.25,
    "tp": 222.62,
-   "upside": 28.8
+   "upside": 30.0
   },
   {
    "rank": 20,
    "ticker": "AVGO",
-   "mcap": 19058.41,
+   "mcap": 19333.0,
    "sbuy": 17,
    "buy": 78,
    "hold": 6,
@@ -301,14 +301,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 398.38,
+   "price": 404.12,
    "tp": 502.07,
-   "upside": 26.0
+   "upside": 24.2
   },
   {
    "rank": 21,
    "ticker": "MU",
-   "mcap": 8595.13,
+   "mcap": 8437.63,
    "sbuy": 17,
    "buy": 70,
    "hold": 11,
@@ -316,14 +316,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 760.19,
+   "price": 746.26,
    "tp": 1287.37,
-   "upside": 69.3
+   "upside": 72.5
   },
   {
    "rank": 22,
    "ticker": "AXON",
-   "mcap": 358.74,
+   "mcap": 351.79,
    "sbuy": 17,
    "buy": 19,
    "hold": 7,
@@ -331,14 +331,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 440.53,
+   "price": 432.0,
    "tp": 520.85,
-   "upside": 18.2
+   "upside": 20.6
   },
   {
    "rank": 23,
    "ticker": "CRWD",
-   "mcap": 2675.84,
+   "mcap": 2672.13,
    "sbuy": 16,
    "buy": 63,
    "hold": 19,
@@ -346,14 +346,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 259.64,
+   "price": 259.28,
    "tp": 257.89,
-   "upside": -0.7
+   "upside": -0.5
   },
   {
    "rank": 24,
    "ticker": "DASH",
-   "mcap": 773.16,
+   "mcap": 763.92,
    "sbuy": 16,
    "buy": 56,
    "hold": 11,
@@ -361,14 +361,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 177.34,
+   "price": 175.22,
    "tp": 246.84,
-   "upside": 39.2
+   "upside": 40.9
   },
   {
    "rank": 25,
    "ticker": "ARM",
-   "mcap": 1977.25,
+   "mcap": 2002.18,
    "sbuy": 16,
    "buy": 43,
    "hold": 27,
@@ -376,14 +376,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 184.79,
+   "price": 187.12,
    "tp": 264.9,
-   "upside": 43.4
+   "upside": 41.6
   },
   {
    "rank": 26,
    "ticker": "ABBV",
-   "mcap": 5172.4,
+   "mcap": 5182.83,
    "sbuy": 16,
    "buy": 32,
    "hold": 10,
@@ -391,29 +391,29 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 292.62,
+   "price": 293.21,
    "tp": 318.64,
-   "upside": 8.9
+   "upside": 8.7
   },
   {
    "rank": 27,
    "ticker": "SYK",
-   "mcap": 1138.19,
+   "mcap": 1139.18,
    "sbuy": 16,
-   "buy": 28,
-   "hold": 15,
+   "buy": 29,
+   "hold": 14,
    "sell": 2,
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 298.98,
-   "tp": 339.86,
-   "upside": 13.7
+   "price": 299.24,
+   "tp": 339.87,
+   "upside": 13.6
   },
   {
    "rank": 28,
    "ticker": "CRWV",
-   "mcap": 321.26,
+   "mcap": 325.43,
    "sbuy": 15,
    "buy": 48,
    "hold": 16,
@@ -421,14 +421,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 57.05,
+   "price": 57.79,
    "tp": 105.68,
-   "upside": 85.2
+   "upside": 82.9
   },
   {
    "rank": 29,
    "ticker": "ISRG",
-   "mcap": 1519.27,
+   "mcap": 1512.75,
    "sbuy": 15,
    "buy": 40,
    "hold": 14,
@@ -436,14 +436,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 438.28,
+   "price": 436.4,
    "tp": 488.62,
-   "upside": 11.5
+   "upside": 12.0
   },
   {
    "rank": 30,
    "ticker": "SLB",
-   "mcap": 694.18,
+   "mcap": 699.64,
    "sbuy": 15,
    "buy": 38,
    "hold": 5,
@@ -451,14 +451,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 47.03,
+   "price": 47.4,
    "tp": 61.72,
-   "upside": 31.2
+   "upside": 30.2
   },
   {
    "rank": 31,
    "ticker": "KKR",
-   "mcap": 840.22,
+   "mcap": 838.08,
    "sbuy": 15,
    "buy": 26,
    "hold": 7,
@@ -466,14 +466,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 94.18,
+   "price": 93.94,
    "tp": 120.86,
-   "upside": 28.3
+   "upside": 28.7
   },
   {
    "rank": 32,
    "ticker": "CRM",
-   "mcap": 1247.09,
+   "mcap": 1242.0,
    "sbuy": 14,
    "buy": 67,
    "hold": 26,
@@ -481,14 +481,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 156.67,
+   "price": 156.03,
    "tp": 240.59,
-   "upside": 53.6
+   "upside": 54.2
   },
   {
    "rank": 33,
    "ticker": "ASML",
-   "mcap": 5182.1,
+   "mcap": 5403.98,
    "sbuy": 14,
    "buy": 62,
    "hold": 4,
@@ -496,14 +496,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1344.54,
-   "tp": 1967.79,
-   "upside": 46.4
+   "price": 1402.11,
+   "tp": 1961.06,
+   "upside": 39.9
   },
   {
    "rank": 34,
    "ticker": "MRVL",
-   "mcap": 1444.35,
+   "mcap": 1456.04,
    "sbuy": 14,
    "buy": 61,
    "hold": 10,
@@ -511,14 +511,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 160.61,
+   "price": 161.91,
    "tp": 254.86,
-   "upside": 58.7
+   "upside": 57.4
   },
   {
    "rank": 35,
    "ticker": "ORCL",
-   "mcap": 3768.59,
+   "mcap": 3695.44,
    "sbuy": 14,
    "buy": 59,
    "hold": 10,
@@ -526,14 +526,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 120.04,
+   "price": 117.71,
    "tp": 204.25,
-   "upside": 70.2
+   "upside": 73.5
   },
   {
    "rank": 36,
    "ticker": "ADI",
-   "mcap": 1734.35,
+   "mcap": 1749.36,
    "sbuy": 14,
    "buy": 50,
    "hold": 6,
@@ -541,14 +541,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 359.32,
+   "price": 362.43,
    "tp": 441.66,
-   "upside": 22.9
+   "upside": 21.9
   },
   {
    "rank": 37,
    "ticker": "CVS",
-   "mcap": 1029.08,
+   "mcap": 1023.45,
    "sbuy": 14,
    "buy": 36,
    "hold": 6,
@@ -556,14 +556,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 80.43,
+   "price": 79.99,
    "tp": 109.19,
-   "upside": 35.8
+   "upside": 36.5
   },
   {
    "rank": 38,
    "ticker": "AMT",
-   "mcap": 947.42,
+   "mcap": 947.65,
    "sbuy": 14,
    "buy": 32,
    "hold": 6,
@@ -571,14 +571,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 204.29,
+   "price": 204.34,
    "tp": 217.83,
    "upside": 6.6
   },
   {
    "rank": 39,
    "ticker": "GM",
-   "mcap": 773.28,
+   "mcap": 766.2,
    "sbuy": 14,
    "buy": 29,
    "hold": 7,
@@ -586,14 +586,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 91.67,
+   "price": 90.83,
    "tp": 103.33,
-   "upside": 12.7
+   "upside": 13.8
   },
   {
    "rank": 40,
    "ticker": "ALNY",
-   "mcap": 230.37,
+   "mcap": 233.05,
    "sbuy": 14,
    "buy": 28,
    "hold": 18,
@@ -601,14 +601,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 172.0,
+   "price": 174.0,
    "tp": 284.19,
-   "upside": 65.2
+   "upside": 63.3
   },
   {
    "rank": 41,
    "ticker": "KO",
-   "mcap": 4046.8,
+   "mcap": 4080.78,
    "sbuy": 14,
    "buy": 27,
    "hold": 10,
@@ -616,14 +616,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 94.07,
+   "price": 94.86,
    "tp": 101.04,
-   "upside": 7.4
+   "upside": 6.5
   },
   {
    "rank": 42,
    "ticker": "VEEV",
-   "mcap": 449.35,
+   "mcap": 454.72,
    "sbuy": 14,
    "buy": 26,
    "hold": 18,
@@ -631,14 +631,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 274.38,
+   "price": 277.66,
    "tp": 319.48,
-   "upside": 16.4
+   "upside": 15.1
   },
   {
    "rank": 43,
    "ticker": "NFLX",
-   "mcap": 2693.34,
+   "mcap": 2652.69,
    "sbuy": 13,
    "buy": 52,
    "hold": 34,
@@ -646,14 +646,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 65.59,
+   "price": 64.6,
    "tp": 83.24,
-   "upside": 26.9
+   "upside": 28.9
   },
   {
    "rank": 44,
    "ticker": "DLR",
-   "mcap": 660.75,
+   "mcap": 664.61,
    "sbuy": 13,
    "buy": 48,
    "hold": 7,
@@ -661,14 +661,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 174.65,
+   "price": 175.67,
    "tp": 221.91,
-   "upside": 27.1
+   "upside": 26.3
   },
   {
    "rank": 45,
    "ticker": "ADSK",
-   "mcap": 454.83,
+   "mcap": 451.13,
    "sbuy": 13,
    "buy": 48,
    "hold": 11,
@@ -676,14 +676,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 218.67,
+   "price": 216.89,
    "tp": 306.95,
-   "upside": 40.4
+   "upside": 41.5
   },
   {
    "rank": 46,
    "ticker": "EQIX",
-   "mcap": 1062.11,
+   "mcap": 1066.75,
    "sbuy": 13,
    "buy": 45,
    "hold": 9,
@@ -691,14 +691,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1072.96,
+   "price": 1077.65,
    "tp": 1230.44,
-   "upside": 14.7
+   "upside": 14.2
   },
   {
    "rank": 47,
    "ticker": "DIS",
-   "mcap": 2327.53,
+   "mcap": 2310.96,
    "sbuy": 13,
    "buy": 42,
    "hold": 8,
@@ -706,14 +706,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 136.27,
+   "price": 135.3,
    "tp": 139.9,
-   "upside": 2.7
+   "upside": 3.4
   },
   {
    "rank": 48,
    "ticker": "UNH",
-   "mcap": 3139.22,
+   "mcap": 3182.76,
    "sbuy": 13,
    "buy": 33,
    "hold": 8,
@@ -721,14 +721,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 350.35,
+   "price": 355.21,
    "tp": 464.69,
-   "upside": 32.6
+   "upside": 30.8
   },
   {
    "rank": 49,
    "ticker": "HAL",
-   "mcap": 256.49,
+   "mcap": 257.82,
    "sbuy": 13,
    "buy": 31,
    "hold": 10,
@@ -736,14 +736,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 31.01,
+   "price": 31.17,
    "tp": 43.04,
-   "upside": 38.8
+   "upside": 38.1
   },
   {
    "rank": 50,
    "ticker": "ALAB",
-   "mcap": 361.89,
+   "mcap": 365.03,
    "sbuy": 13,
    "buy": 26,
    "hold": 14,
@@ -751,14 +751,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 207.05,
+   "price": 208.85,
    "tp": 326.3,
-   "upside": 57.6
+   "upside": 56.2
   },
   {
    "rank": 51,
    "ticker": "FCX",
-   "mcap": 734.4,
+   "mcap": 738.56,
    "sbuy": 13,
    "buy": 23,
    "hold": 8,
@@ -766,14 +766,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 51.18,
+   "price": 51.47,
    "tp": 73.68,
-   "upside": 44.0
+   "upside": 43.2
   },
   {
    "rank": 52,
    "ticker": "NDAQ",
-   "mcap": 638.82,
+   "mcap": 635.49,
    "sbuy": 13,
    "buy": 16,
    "hold": 5,
@@ -781,14 +781,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 115.11,
+   "price": 114.51,
    "tp": 122.25,
-   "upside": 6.2
+   "upside": 6.8
   },
   {
    "rank": 53,
    "ticker": "GEV",
-   "mcap": 2153.78,
+   "mcap": 2160.0,
    "sbuy": 12,
    "buy": 50,
    "hold": 11,
@@ -796,14 +796,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 813.74,
+   "price": 816.09,
    "tp": 1097.46,
-   "upside": 34.9
+   "upside": 34.5
   },
   {
    "rank": 54,
    "ticker": "BKNG",
-   "mcap": 1137.86,
+   "mcap": 1127.3,
    "sbuy": 12,
    "buy": 47,
    "hold": 14,
@@ -811,14 +811,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 153.0,
+   "price": 151.58,
    "tp": 213.43,
-   "upside": 39.5
+   "upside": 40.8
   },
   {
    "rank": 55,
    "ticker": "APP",
-   "mcap": 1675.33,
+   "mcap": 1653.5,
    "sbuy": 12,
    "buy": 45,
    "hold": 12,
@@ -826,14 +826,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 505.65,
+   "price": 499.06,
    "tp": 491.28,
-   "upside": -2.8
+   "upside": -1.6
   },
   {
    "rank": 56,
    "ticker": "VRTX",
-   "mcap": 1332.11,
+   "mcap": 1324.76,
    "sbuy": 12,
    "buy": 41,
    "hold": 9,
@@ -841,14 +841,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 525.41,
+   "price": 522.51,
    "tp": 598.14,
-   "upside": 13.8
+   "upside": 14.5
   },
   {
    "rank": 57,
    "ticker": "AAPL",
-   "mcap": 50233.4,
+   "mcap": 49955.83,
    "sbuy": 12,
    "buy": 40,
    "hold": 24,
@@ -856,14 +856,14 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 345.67,
+   "price": 343.76,
    "tp": 350.33,
-   "upside": 1.3
+   "upside": 1.9
   },
   {
    "rank": 58,
    "ticker": "HOOD",
-   "mcap": 690.14,
+   "mcap": 664.83,
    "sbuy": 12,
    "buy": 40,
    "hold": 13,
@@ -871,14 +871,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 76.64,
+   "price": 73.83,
    "tp": 115.81,
-   "upside": 51.1
+   "upside": 56.9
   },
   {
    "rank": 59,
    "ticker": "FANG",
-   "mcap": 515.63,
+   "mcap": 515.8,
    "sbuy": 12,
    "buy": 40,
    "hold": 11,
@@ -886,14 +886,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 174.95,
+   "price": 175.01,
    "tp": 232.2,
    "upside": 32.7
   },
   {
    "rank": 60,
    "ticker": "TWLO",
-   "mcap": 272.67,
+   "mcap": 269.59,
    "sbuy": 12,
    "buy": 38,
    "hold": 10,
@@ -901,14 +901,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 176.22,
+   "price": 174.23,
    "tp": 262.38,
-   "upside": 48.9
+   "upside": 50.6
   },
   {
    "rank": 61,
    "ticker": "SPGI",
-   "mcap": 1362.96,
+   "mcap": 1364.27,
    "sbuy": 12,
    "buy": 34,
    "hold": 2,
@@ -916,14 +916,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 470.15,
+   "price": 470.6,
    "tp": 533.1,
-   "upside": 13.4
+   "upside": 13.3
   },
   {
    "rank": 62,
    "ticker": "WMB",
-   "mcap": 935.28,
+   "mcap": 927.78,
    "sbuy": 12,
    "buy": 34,
    "hold": 4,
@@ -931,14 +931,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 74.81,
+   "price": 74.21,
    "tp": 87.33,
-   "upside": 16.7
+   "upside": 17.7
   },
   {
    "rank": 63,
    "ticker": "EXE",
-   "mcap": 198.95,
+   "mcap": 190.22,
    "sbuy": 12,
    "buy": 34,
    "hold": 12,
@@ -946,14 +946,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 86.14,
+   "price": 82.36,
    "tp": 115.13,
-   "upside": 33.7
+   "upside": 39.8
   },
   {
    "rank": 64,
    "ticker": "GILD",
-   "mcap": 2025.85,
+   "mcap": 2054.0,
    "sbuy": 12,
    "buy": 33,
    "hold": 12,
@@ -961,14 +961,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 163.33,
+   "price": 165.6,
    "tp": 178.5,
-   "upside": 9.3
+   "upside": 7.8
   },
   {
    "rank": 65,
    "ticker": "ECL",
-   "mcap": 860.53,
+   "mcap": 859.07,
    "sbuy": 12,
    "buy": 32,
    "hold": 4,
@@ -976,14 +976,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 306.82,
+   "price": 306.3,
    "tp": 347.33,
-   "upside": 13.2
+   "upside": 13.4
   },
   {
    "rank": 66,
    "ticker": "TSLA",
-   "mcap": 15554.89,
+   "mcap": 15250.93,
    "sbuy": 12,
    "buy": 31,
    "hold": 45,
@@ -991,14 +991,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 393.52,
+   "price": 385.83,
    "tp": 407.37,
-   "upside": 3.5
+   "upside": 5.6
   },
   {
    "rank": 67,
    "ticker": "CVX",
-   "mcap": 4092.36,
+   "mcap": 4160.27,
    "sbuy": 12,
    "buy": 30,
    "hold": 11,
@@ -1006,14 +1006,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 209.73,
+   "price": 213.21,
    "tp": 241.52,
-   "upside": 15.2
+   "upside": 13.3
   },
   {
    "rank": 68,
    "ticker": "KLAC",
-   "mcap": 1805.91,
+   "mcap": 1847.08,
    "sbuy": 12,
    "buy": 30,
    "hold": 16,
@@ -1021,14 +1021,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 138.6,
+   "price": 141.76,
    "tp": 206.81,
-   "upside": 49.2
+   "upside": 45.9
   },
   {
    "rank": 69,
    "ticker": "COF",
-   "mcap": 1033.92,
+   "mcap": 1030.61,
    "sbuy": 12,
    "buy": 30,
    "hold": 6,
@@ -1036,14 +1036,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 171.88,
+   "price": 171.33,
    "tp": 247.33,
-   "upside": 43.9
+   "upside": 44.4
   },
   {
    "rank": 70,
    "ticker": "TYL",
-   "mcap": 162.72,
+   "mcap": 163.87,
    "sbuy": 12,
    "buy": 27,
    "hold": 8,
@@ -1051,14 +1051,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 409.25,
+   "price": 412.16,
    "tp": 456.96,
-   "upside": 11.7
+   "upside": 10.9
   },
   {
    "rank": 71,
    "ticker": "WELL",
-   "mcap": 1957.34,
+   "mcap": 1946.27,
    "sbuy": 12,
    "buy": 26,
    "hold": 5,
@@ -1066,14 +1066,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 266.81,
+   "price": 265.3,
    "tp": 270.18,
-   "upside": 1.3
+   "upside": 1.8
   },
   {
    "rank": 72,
    "ticker": "CEG",
-   "mcap": 986.81,
+   "mcap": 967.13,
    "sbuy": 12,
    "buy": 26,
    "hold": 13,
@@ -1081,14 +1081,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 280.65,
+   "price": 275.06,
    "tp": 334.45,
-   "upside": 19.2
+   "upside": 21.6
   },
   {
    "rank": 73,
    "ticker": "SCHW",
-   "mcap": 1649.03,
+   "mcap": 1643.16,
    "sbuy": 12,
    "buy": 24,
    "hold": 10,
@@ -1096,14 +1096,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 95.54,
+   "price": 95.2,
    "tp": 116.09,
-   "upside": 21.5
+   "upside": 21.9
   },
   {
    "rank": 74,
    "ticker": "CI",
-   "mcap": 697.52,
+   "mcap": 699.47,
    "sbuy": 12,
    "buy": 24,
    "hold": 12,
@@ -1111,89 +1111,89 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 264.71,
+   "price": 265.45,
    "tp": 342.24,
-   "upside": 29.3
+   "upside": 28.9
   },
   {
    "rank": 75,
    "ticker": "CIEN",
-   "mcap": 378.97,
+   "mcap": 377.5,
    "sbuy": 12,
    "buy": 23,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": 22,
+   "change": 0,
    "new": false,
-   "price": 267.35,
+   "price": 266.31,
    "tp": 373.21,
-   "upside": 39.6
+   "upside": 40.1
   },
   {
    "rank": 76,
    "ticker": "CVNA",
-   "mcap": 582.87,
+   "mcap": 577.59,
    "sbuy": 12,
    "buy": 22,
    "hold": 12,
    "sell": 2,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 80.65,
+   "price": 79.92,
    "tp": 82.45,
-   "upside": 2.2
+   "upside": 3.2
   },
   {
    "rank": 77,
    "ticker": "GEHC",
-   "mcap": 360.04,
+   "mcap": 363.52,
    "sbuy": 12,
    "buy": 22,
    "hold": 12,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 79.63,
+   "price": 80.4,
    "tp": 90.02,
-   "upside": 13.0
+   "upside": 12.0
   },
   {
    "rank": 78,
    "ticker": "TPR",
-   "mcap": 255.22,
+   "mcap": 257.12,
    "sbuy": 12,
    "buy": 22,
    "hold": 8,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 129.87,
+   "price": 130.84,
    "tp": 164.0,
-   "upside": 26.3
+   "upside": 25.3
   },
   {
    "rank": 79,
    "ticker": "BE",
-   "mcap": 628.03,
+   "mcap": 633.12,
    "sbuy": 12,
    "buy": 21,
    "hold": 21,
    "sell": 2,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 212.42,
+   "price": 214.14,
    "tp": 274.68,
-   "upside": 29.3
+   "upside": 28.3
   },
   {
    "rank": 80,
    "ticker": "PLD",
-   "mcap": 1264.56,
+   "mcap": 1266.18,
    "sbuy": 12,
    "buy": 16,
    "hold": 6,
@@ -1201,14 +1201,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 133.04,
+   "price": 133.21,
    "tp": 151.36,
-   "upside": 13.8
+   "upside": 13.6
   },
   {
    "rank": 81,
    "ticker": "CL",
-   "mcap": 765.59,
+   "mcap": 760.9,
    "sbuy": 12,
    "buy": 16,
    "hold": 12,
@@ -1216,14 +1216,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 96.31,
+   "price": 95.72,
    "tp": 102.35,
-   "upside": 6.3
+   "upside": 6.9
   },
   {
    "rank": 82,
    "ticker": "ESS",
-   "mcap": 181.5,
+   "mcap": 181.45,
    "sbuy": 12,
    "buy": 8,
    "hold": 28,
@@ -1231,14 +1231,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 282.1,
+   "price": 282.03,
    "tp": 295.94,
    "upside": 4.9
   },
   {
    "rank": 83,
    "ticker": "AMD",
-   "mcap": 7962.52,
+   "mcap": 8012.67,
    "sbuy": 11,
    "buy": 84,
    "hold": 13,
@@ -1246,14 +1246,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 481.1,
+   "price": 484.13,
    "tp": 643.33,
-   "upside": 33.7
+   "upside": 32.9
   },
   {
    "rank": 84,
    "ticker": "EW",
-   "mcap": 610.19,
+   "mcap": 605.99,
    "sbuy": 11,
    "buy": 41,
    "hold": 7,
@@ -1261,14 +1261,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 106.12,
+   "price": 105.39,
    "tp": 118.8,
-   "upside": 11.9
+   "upside": 12.7
   },
   {
    "rank": 85,
    "ticker": "BA",
-   "mcap": 1285.51,
+   "mcap": 1281.71,
    "sbuy": 11,
    "buy": 40,
    "hold": 7,
@@ -1276,14 +1276,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 162.22,
+   "price": 161.74,
    "tp": 229.75,
-   "upside": 41.6
+   "upside": 42.0
   },
   {
    "rank": 86,
    "ticker": "LIN",
-   "mcap": 2333.29,
+   "mcap": 2342.57,
    "sbuy": 11,
    "buy": 36,
    "hold": 9,
@@ -1291,14 +1291,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 508.25,
+   "price": 510.27,
    "tp": 558.72,
-   "upside": 9.9
+   "upside": 9.5
   },
   {
    "rank": 87,
    "ticker": "ABT",
-   "mcap": 1871.02,
+   "mcap": 1862.18,
    "sbuy": 11,
    "buy": 36,
    "hold": 10,
@@ -1306,14 +1306,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 108.03,
+   "price": 107.52,
    "tp": 119.35,
-   "upside": 10.5
+   "upside": 11.0
   },
   {
    "rank": 88,
    "ticker": "CCL",
-   "mcap": 407.31,
+   "mcap": 399.43,
    "sbuy": 11,
    "buy": 36,
    "hold": 13,
@@ -1321,14 +1321,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 30.51,
+   "price": 29.92,
    "tp": 36.3,
-   "upside": 19.0
+   "upside": 21.3
   },
   {
    "rank": 89,
    "ticker": "BAC",
-   "mcap": 3274.15,
+   "mcap": 3258.97,
    "sbuy": 11,
    "buy": 32,
    "hold": 9,
@@ -1336,14 +1336,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 47.45,
+   "price": 47.23,
    "tp": 61.2,
-   "upside": 29.0
+   "upside": 29.6
   },
   {
    "rank": 90,
    "ticker": "CRH",
-   "mcap": 588.73,
+   "mcap": 590.39,
    "sbuy": 11,
    "buy": 32,
    "hold": 3,
@@ -1351,14 +1351,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 88.5,
+   "price": 88.75,
    "tp": 120.27,
-   "upside": 35.9
+   "upside": 35.5
   },
   {
    "rank": 91,
    "ticker": "DELL",
-   "mcap": 2305.26,
+   "mcap": 2229.94,
    "sbuy": 11,
    "buy": 30,
    "hold": 19,
@@ -1366,14 +1366,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 369.71,
+   "price": 357.63,
    "tp": 474.65,
-   "upside": 28.4
+   "upside": 32.7
   },
   {
    "rank": 92,
    "ticker": "C",
-   "mcap": 1857.47,
+   "mcap": 1854.66,
    "sbuy": 11,
    "buy": 30,
    "hold": 8,
@@ -1381,14 +1381,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 112.22,
+   "price": 112.05,
    "tp": 147.6,
-   "upside": 31.5
+   "upside": 31.7
   },
   {
    "rank": 93,
    "ticker": "WFC",
-   "mcap": 2396.68,
+   "mcap": 2389.77,
    "sbuy": 11,
    "buy": 29,
    "hold": 16,
@@ -1396,14 +1396,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 79.84,
+   "price": 79.61,
    "tp": 96.96,
-   "upside": 21.4
+   "upside": 21.8
   },
   {
    "rank": 94,
    "ticker": "BSX",
-   "mcap": 681.98,
+   "mcap": 681.83,
    "sbuy": 11,
    "buy": 28,
    "hold": 24,
@@ -1411,14 +1411,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 47.05,
+   "price": 47.04,
    "tp": 49.89,
-   "upside": 6.0
+   "upside": 6.1
   },
   {
    "rank": 95,
    "ticker": "FITB",
-   "mcap": 427.15,
+   "mcap": 426.61,
    "sbuy": 11,
    "buy": 28,
    "hold": 6,
@@ -1426,14 +1426,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 47.27,
+   "price": 47.21,
    "tp": 59.69,
-   "upside": 26.3
+   "upside": 26.4
   },
   {
    "rank": 96,
    "ticker": "VTR",
-   "mcap": 492.49,
+   "mcap": 488.68,
    "sbuy": 11,
    "buy": 27,
    "hold": 8,
@@ -1441,44 +1441,44 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 93.13,
+   "price": 92.41,
    "tp": 100.36,
-   "upside": 7.8
+   "upside": 8.6
   },
   {
    "rank": 97,
    "ticker": "PG",
-   "mcap": 4090.66,
+   "mcap": 4064.23,
    "sbuy": 11,
    "buy": 20,
    "hold": 17,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 176.49,
+   "price": 175.35,
    "tp": 181.39,
-   "upside": 2.8
+   "upside": 3.4
   },
   {
    "rank": 98,
    "ticker": "RTX",
-   "mcap": 2852.45,
+   "mcap": 2837.2,
    "sbuy": 11,
    "buy": 20,
    "hold": 19,
    "sell": 0,
    "ssell": 0,
-   "change": -19,
+   "change": 0,
    "new": false,
-   "price": 211.38,
+   "price": 210.25,
    "tp": 227.83,
-   "upside": 7.8
+   "upside": 8.4
   },
   {
    "rank": 99,
    "ticker": "EL",
-   "mcap": 377.08,
+   "mcap": 370.66,
    "sbuy": 11,
    "buy": 20,
    "hold": 28,
@@ -1486,14 +1486,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 104.07,
+   "price": 102.3,
    "tp": 117.74,
-   "upside": 13.1
+   "upside": 15.1
   },
   {
    "rank": 100,
    "ticker": "CPAY",
-   "mcap": 301.21,
+   "mcap": 300.76,
    "sbuy": 11,
    "buy": 18,
    "hold": 6,
@@ -1501,14 +1501,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 470.85,
+   "price": 470.14,
    "tp": 515.94,
-   "upside": 9.6
+   "upside": 9.7
   },
   {
    "rank": 101,
    "ticker": "INVH",
-   "mcap": 162.99,
+   "mcap": 162.07,
    "sbuy": 11,
    "buy": 18,
    "hold": 21,
@@ -1516,14 +1516,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 28.29,
+   "price": 28.13,
    "tp": 32.46,
-   "upside": 14.7
+   "upside": 15.4
   },
   {
    "rank": 102,
    "ticker": "LRCX",
-   "mcap": 2236.64,
+   "mcap": 2322.58,
    "sbuy": 10,
    "buy": 50,
    "hold": 8,
@@ -1531,14 +1531,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 179.05,
+   "price": 185.93,
    "tp": 327.23,
-   "upside": 82.8
+   "upside": 76.0
   },
   {
    "rank": 103,
    "ticker": "ABNB",
-   "mcap": 1084.72,
+   "mcap": 1071.91,
    "sbuy": 10,
    "buy": 45,
    "hold": 32,
@@ -1546,14 +1546,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 184.62,
+   "price": 182.44,
    "tp": 208.25,
-   "upside": 12.8
+   "upside": 14.1
   },
   {
    "rank": 104,
    "ticker": "DVN",
-   "mcap": 496.8,
+   "mcap": 494.75,
    "sbuy": 10,
    "buy": 42,
    "hold": 5,
@@ -1561,14 +1561,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 43.59,
+   "price": 43.41,
    "tp": 58.0,
-   "upside": 33.1
+   "upside": 33.6
   },
   {
    "rank": 105,
    "ticker": "LLY",
-   "mcap": 12023.37,
+   "mcap": 11991.57,
    "sbuy": 10,
    "buy": 41,
    "hold": 8,
@@ -1576,14 +1576,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 1349.81,
+   "price": 1346.24,
    "tp": 1531.43,
-   "upside": 13.5
+   "upside": 13.8
   },
   {
    "rank": 106,
    "ticker": "SNPS",
-   "mcap": 810.12,
+   "mcap": 800.03,
    "sbuy": 10,
    "buy": 40,
    "hold": 2,
@@ -1591,299 +1591,299 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 425.73,
+   "price": 420.43,
    "tp": 595.07,
-   "upside": 39.8
+   "upside": 41.5
   },
   {
    "rank": 107,
    "ticker": "CDNS",
-   "mcap": 767.22,
+   "mcap": 763.93,
    "sbuy": 10,
    "buy": 38,
    "hold": 2,
    "sell": 0,
    "ssell": 0,
-   "change": 40,
+   "change": 0,
    "new": false,
-   "price": 279.62,
+   "price": 278.42,
    "tp": 409.28,
-   "upside": 46.4
+   "upside": 47.0
   },
   {
    "rank": 108,
    "ticker": "ORLY",
-   "mcap": 719.2,
+   "mcap": 726.9,
    "sbuy": 10,
    "buy": 38,
    "hold": 12,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 89.67,
+   "price": 90.63,
    "tp": 106.41,
-   "upside": 18.7
+   "upside": 17.4
   },
   {
    "rank": 109,
    "ticker": "DAL",
-   "mcap": 554.29,
+   "mcap": 549.88,
    "sbuy": 10,
    "buy": 38,
    "hold": 0,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 84.25,
+   "price": 83.58,
    "tp": 101.9,
-   "upside": 20.9
+   "upside": 21.9
   },
   {
    "rank": 110,
    "ticker": "AZO",
-   "mcap": 485.5,
+   "mcap": 485.49,
    "sbuy": 10,
    "buy": 38,
    "hold": 10,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 3055.06,
+   "price": 3055.01,
    "tp": 3631.36,
    "upside": 18.9
   },
   {
    "rank": 111,
    "ticker": "COST",
-   "mcap": 4667.65,
+   "mcap": 4673.29,
    "sbuy": 10,
    "buy": 37,
    "hold": 31,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 1051.81,
+   "price": 1053.08,
    "tp": 1119.47,
-   "upside": 6.4
+   "upside": 6.3
   },
   {
    "rank": 112,
    "ticker": "ETN",
-   "mcap": 1302.56,
+   "mcap": 1305.63,
    "sbuy": 10,
    "buy": 32,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 335.28,
+   "price": 336.07,
    "tp": 436.46,
-   "upside": 30.2
+   "upside": 29.9
   },
   {
    "rank": 113,
    "ticker": "MELI",
-   "mcap": 775.56,
+   "mcap": 768.36,
    "sbuy": 10,
    "buy": 32,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 1529.8,
+   "price": 1515.59,
    "tp": 2129.68,
-   "upside": 39.2
+   "upside": 40.5
   },
   {
    "rank": 114,
    "ticker": "NXPI",
-   "mcap": 674.29,
+   "mcap": 685.46,
    "sbuy": 10,
    "buy": 30,
    "hold": 18,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 267.52,
+   "price": 271.95,
    "tp": 301.21,
-   "upside": 12.6
+   "upside": 10.8
   },
   {
    "rank": 115,
    "ticker": "TRGP",
-   "mcap": 678.82,
+   "mcap": 676.87,
    "sbuy": 10,
    "buy": 29,
    "hold": 0,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 316.52,
+   "price": 315.61,
    "tp": 342.17,
-   "upside": 8.1
+   "upside": 8.4
   },
   {
    "rank": 116,
    "ticker": "MRK",
-   "mcap": 3423.24,
+   "mcap": 3407.46,
    "sbuy": 10,
    "buy": 28,
    "hold": 18,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 138.86,
+   "price": 138.22,
    "tp": 161.38,
-   "upside": 16.2
+   "upside": 16.8
   },
   {
    "rank": 117,
    "ticker": "MCO",
-   "mcap": 837.12,
+   "mcap": 838.15,
    "sbuy": 10,
    "buy": 28,
    "hold": 12,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 485.5,
+   "price": 486.1,
    "tp": 557.14,
-   "upside": 14.8
+   "upside": 14.6
   },
   {
    "rank": 118,
    "ticker": "INTU",
-   "mcap": 749.33,
+   "mcap": 737.5,
    "sbuy": 10,
    "buy": 28,
    "hold": 28,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 284.41,
+   "price": 279.92,
    "tp": 355.49,
-   "upside": 25.0
+   "upside": 27.0
   },
   {
    "rank": 119,
    "ticker": "WDAY",
-   "mcap": 397.56,
+   "mcap": 395.91,
    "sbuy": 10,
    "buy": 28,
    "hold": 42,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 167.04,
+   "price": 166.35,
    "tp": 200.69,
-   "upside": 20.1
+   "upside": 20.6
   },
   {
    "rank": 120,
    "ticker": "BLK",
-   "mcap": 1763.56,
+   "mcap": 1762.79,
    "sbuy": 10,
    "buy": 26,
    "hold": 2,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 1142.03,
+   "price": 1141.53,
    "tp": 1372.78,
-   "upside": 20.2
+   "upside": 20.3
   },
   {
    "rank": 121,
    "ticker": "CFG",
-   "mcap": 234.41,
+   "mcap": 233.95,
    "sbuy": 10,
    "buy": 26,
    "hold": 4,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 55.92,
+   "price": 55.81,
    "tp": 74.66,
-   "upside": 33.5
+   "upside": 33.8
   },
   {
    "rank": 122,
    "ticker": "P",
-   "mcap": 470.77,
+   "mcap": 460.97,
    "sbuy": 10,
    "buy": 25,
    "hold": 2,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 140.69,
+   "price": 137.76,
    "tp": 152.0,
-   "upside": 8.0
+   "upside": 10.3
   },
   {
    "rank": 123,
    "ticker": "RKLB",
-   "mcap": 379.83,
+   "mcap": 364.78,
    "sbuy": 10,
    "buy": 24,
    "hold": 8,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 56.44,
+   "price": 54.21,
    "tp": 89.77,
-   "upside": 59.1
+   "upside": 65.6
   },
   {
    "rank": 124,
    "ticker": "RL",
-   "mcap": 225.07,
+   "mcap": 226.93,
    "sbuy": 10,
    "buy": 24,
    "hold": 2,
    "sell": 1,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 380.82,
+   "price": 383.96,
    "tp": 448.53,
-   "upside": 17.8
+   "upside": 16.8
   },
   {
    "rank": 125,
    "ticker": "MDLZ",
-   "mcap": 808.74,
+   "mcap": 814.19,
    "sbuy": 10,
    "buy": 23,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 63.89,
+   "price": 64.32,
    "tp": 71.61,
-   "upside": 12.1
+   "upside": 11.3
   },
   {
    "rank": 126,
    "ticker": "RDDT",
-   "mcap": 222.58,
+   "mcap": 216.42,
    "sbuy": 10,
    "buy": 23,
    "hold": 30,
@@ -1891,14 +1891,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 115.27,
+   "price": 112.08,
    "tp": 138.92,
-   "upside": 20.5
+   "upside": 23.9
   },
   {
    "rank": 127,
    "ticker": "SW",
-   "mcap": 205.46,
+   "mcap": 206.24,
    "sbuy": 10,
    "buy": 23,
    "hold": 0,
@@ -1906,14 +1906,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 39.17,
+   "price": 39.32,
    "tp": 53.17,
-   "upside": 35.7
+   "upside": 35.2
   },
   {
    "rank": 128,
    "ticker": "JPM",
-   "mcap": 8272.22,
+   "mcap": 8270.1,
    "sbuy": 10,
    "buy": 22,
    "hold": 22,
@@ -1921,14 +1921,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 311.5,
+   "price": 311.42,
    "tp": 369.96,
    "upside": 18.8
   },
   {
    "rank": 129,
    "ticker": "JNJ",
-   "mcap": 6205.08,
+   "mcap": 6238.06,
    "sbuy": 10,
    "buy": 22,
    "hold": 10,
@@ -1936,14 +1936,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 257.76,
+   "price": 259.13,
    "tp": 285.76,
-   "upside": 10.9
+   "upside": 10.3
   },
   {
    "rank": 130,
    "ticker": "DE",
-   "mcap": 1728.88,
+   "mcap": 1723.6,
    "sbuy": 10,
    "buy": 22,
    "hold": 18,
@@ -1951,14 +1951,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 641.24,
+   "price": 639.28,
    "tp": 704.05,
-   "upside": 9.8
+   "upside": 10.1
   },
   {
    "rank": 131,
    "ticker": "PNC",
-   "mcap": 805.46,
+   "mcap": 805.98,
    "sbuy": 10,
    "buy": 22,
    "hold": 14,
@@ -1966,14 +1966,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 203.0,
+   "price": 203.13,
    "tp": 258.1,
    "upside": 27.1
   },
   {
    "rank": 132,
    "ticker": "AXP",
-   "mcap": 2056.31,
+   "mcap": 2057.66,
    "sbuy": 10,
    "buy": 20,
    "hold": 28,
@@ -1981,419 +1981,419 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 306.66,
+   "price": 306.86,
    "tp": 364.29,
-   "upside": 18.8
+   "upside": 18.7
   },
   {
    "rank": 133,
    "ticker": "KDP",
-   "mcap": 476.97,
+   "mcap": 476.11,
    "sbuy": 10,
    "buy": 19,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 33.41,
+   "price": 33.35,
    "tp": 38.88,
-   "upside": 16.4
+   "upside": 16.6
   },
   {
    "rank": 134,
    "ticker": "MET",
-   "mcap": 579.3,
+   "mcap": 582.94,
    "sbuy": 10,
    "buy": 18,
    "hold": 9,
    "sell": 0,
    "ssell": 1,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 92.18,
+   "price": 92.76,
    "tp": 110.65,
-   "upside": 20.0
+   "upside": 19.3
   },
   {
    "rank": 135,
    "ticker": "TRI",
-   "mcap": 442.95,
+   "mcap": 442.99,
    "sbuy": 10,
    "buy": 18,
    "hold": 10,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 102.19,
+   "price": 102.2,
    "tp": 128.58,
    "upside": 25.8
   },
   {
    "rank": 136,
    "ticker": "ARES",
-   "mcap": 301.17,
+   "mcap": 298.49,
    "sbuy": 10,
    "buy": 18,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 132.31,
+   "price": 131.13,
    "tp": 149.19,
-   "upside": 12.8
+   "upside": 13.8
   },
   {
    "rank": 137,
    "ticker": "IFF",
-   "mcap": 197.33,
+   "mcap": 196.91,
    "sbuy": 10,
    "buy": 18,
    "hold": 10,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 78.81,
+   "price": 78.64,
    "tp": 98.41,
-   "upside": 24.9
+   "upside": 25.1
   },
   {
    "rank": 138,
    "ticker": "FRT",
-   "mcap": 94.97,
+   "mcap": 95.42,
    "sbuy": 10,
    "buy": 16,
    "hold": 12,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 110.4,
+   "price": 110.93,
    "tp": 127.63,
-   "upside": 15.6
+   "upside": 15.1
   },
   {
    "rank": 139,
    "ticker": "CBRE",
-   "mcap": 402.9,
+   "mcap": 403.42,
    "sbuy": 10,
    "buy": 14,
    "hold": 2,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 139.8,
+   "price": 139.98,
    "tp": 170.75,
-   "upside": 22.1
+   "upside": 22.0
   },
   {
    "rank": 140,
    "ticker": "LUV",
-   "mcap": 213.71,
+   "mcap": 211.85,
    "sbuy": 10,
    "buy": 14,
    "hold": 21,
    "sell": 2,
    "ssell": 5,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 43.65,
+   "price": 43.27,
    "tp": 50.8,
-   "upside": 16.4
+   "upside": 17.4
   },
   {
    "rank": 141,
    "ticker": "REG",
-   "mcap": 134.73,
+   "mcap": 135.22,
    "sbuy": 10,
    "buy": 14,
    "hold": 16,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 73.57,
+   "price": 73.84,
    "tp": 84.17,
-   "upside": 14.4
+   "upside": 14.0
   },
   {
    "rank": 142,
    "ticker": "MSI",
-   "mcap": 940.25,
+   "mcap": 942.07,
    "sbuy": 10,
    "buy": 12,
    "hold": 5,
    "sell": 0,
    "ssell": 1,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 568.7,
+   "price": 569.8,
    "tp": 563.7,
-   "upside": -0.9
+   "upside": -1.1
   },
   {
    "rank": 143,
    "ticker": "CME",
-   "mcap": 1152.4,
+   "mcap": 1152.05,
    "sbuy": 10,
    "buy": 8,
    "hold": 12,
    "sell": 2,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 321.96,
+   "price": 321.86,
    "tp": 323.31,
-   "upside": 0.4
+   "upside": 0.5
   },
   {
    "rank": 144,
    "ticker": "COIN",
-   "mcap": 269.32,
+   "mcap": 259.68,
    "sbuy": 9,
    "buy": 44,
    "hold": 20,
    "sell": 3,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 101.72,
+   "price": 98.08,
    "tp": 169.02,
-   "upside": 66.2
+   "upside": 72.3
   },
   {
    "rank": 145,
    "ticker": "DXCM",
-   "mcap": 304.4,
+   "mcap": 304.92,
    "sbuy": 9,
    "buy": 42,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 81.62,
+   "price": 81.76,
    "tp": 97.11,
-   "upside": 19.0
+   "upside": 18.8
   },
   {
    "rank": 146,
    "ticker": "COHR",
-   "mcap": 506.97,
+   "mcap": 496.34,
    "sbuy": 9,
    "buy": 37,
    "hold": 9,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 257.4,
+   "price": 252.0,
    "tp": 368.96,
-   "upside": 43.3
+   "upside": 46.4
   },
   {
    "rank": 147,
    "ticker": "LOW",
-   "mcap": 1230.94,
+   "mcap": 1232.79,
    "sbuy": 9,
    "buy": 36,
    "hold": 21,
    "sell": 2,
    "ssell": 2,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 219.4,
+   "price": 219.73,
    "tp": 249.76,
-   "upside": 13.8
+   "upside": 13.7
   },
   {
    "rank": 148,
    "ticker": "STX",
-   "mcap": 1379.73,
+   "mcap": 1392.31,
    "sbuy": 9,
    "buy": 35,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 601.03,
+   "price": 606.51,
    "tp": 957.96,
-   "upside": 59.4
+   "upside": 57.9
   },
   {
    "rank": 149,
    "ticker": "WDC",
-   "mcap": 1346.7,
+   "mcap": 1341.84,
    "sbuy": 9,
    "buy": 34,
    "hold": 9,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 359.77,
+   "price": 358.47,
    "tp": 569.5,
-   "upside": 58.3
+   "upside": 58.9
   },
   {
    "rank": 150,
    "ticker": "SNDK",
-   "mcap": 995.57,
+   "mcap": 998.3,
    "sbuy": 9,
    "buy": 34,
    "hold": 7,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 87.46,
+   "price": 87.7,
    "tp": 220.45,
-   "upside": 152.1
+   "upside": 151.4
   },
   {
    "rank": 151,
    "ticker": "HUM",
-   "mcap": 522.58,
+   "mcap": 528.35,
    "sbuy": 9,
    "buy": 32,
    "hold": 9,
    "sell": 2,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 435.11,
+   "price": 439.91,
    "tp": 530.24,
-   "upside": 21.9
+   "upside": 20.5
   },
   {
    "rank": 152,
    "ticker": "LNG",
-   "mcap": 642.43,
+   "mcap": 641.53,
    "sbuy": 9,
    "buy": 28,
    "hold": 6,
    "sell": 0,
    "ssell": 1,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 314.6,
+   "price": 314.16,
    "tp": 344.3,
-   "upside": 9.4
+   "upside": 9.6
   },
   {
    "rank": 153,
    "ticker": "XEL",
-   "mcap": 514.91,
+   "mcap": 511.19,
    "sbuy": 9,
    "buy": 28,
    "hold": 3,
    "sell": 0,
    "ssell": 1,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 80.22,
+   "price": 79.64,
    "tp": 90.9,
-   "upside": 13.3
+   "upside": 14.1
   },
   {
    "rank": 154,
    "ticker": "RSG",
-   "mcap": 756.85,
+   "mcap": 764.07,
    "sbuy": 9,
    "buy": 26,
    "hold": 18,
    "sell": 0,
    "ssell": 2,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 248.44,
+   "price": 250.81,
    "tp": 260.76,
-   "upside": 5.0
+   "upside": 4.0
   },
   {
    "rank": 155,
    "ticker": "COP",
-   "mcap": 1610.81,
+   "mcap": 1627.25,
    "sbuy": 9,
    "buy": 25,
    "hold": 28,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 136.24,
+   "price": 137.63,
    "tp": 154.31,
-   "upside": 13.3
+   "upside": 12.1
   },
   {
    "rank": 156,
    "ticker": "APO",
-   "mcap": 689.09,
+   "mcap": 696.77,
    "sbuy": 9,
    "buy": 23,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": -31,
+   "change": 0,
    "new": false,
-   "price": 116.71,
+   "price": 118.01,
    "tp": 145.33,
-   "upside": 24.5
+   "upside": 23.2
   },
   {
    "rank": 157,
    "ticker": "APD",
-   "mcap": 659.53,
+   "mcap": 660.71,
    "sbuy": 9,
    "buy": 22,
    "hold": 17,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 296.16,
+   "price": 296.69,
    "tp": 344.86,
-   "upside": 16.4
+   "upside": 16.2
   },
   {
    "rank": 158,
    "ticker": "PPL",
-   "mcap": 251.87,
+   "mcap": 252.17,
    "sbuy": 9,
    "buy": 22,
    "hold": 7,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 33.46,
+   "price": 33.5,
    "tp": 40.44,
-   "upside": 20.9
+   "upside": 20.7
   },
   {
    "rank": 159,
    "ticker": "HPE",
-   "mcap": 668.87,
+   "mcap": 655.74,
    "sbuy": 9,
    "buy": 20,
    "hold": 19,
    "sell": 0,
    "ssell": 0,
-   "change": -26,
+   "change": 0,
    "new": false,
-   "price": 50.92,
+   "price": 49.92,
    "tp": 63.81,
-   "upside": 25.3
+   "upside": 27.8
   },
   {
    "rank": 160,
    "ticker": "SYF",
-   "mcap": 199.64,
+   "mcap": 198.61,
    "sbuy": 9,
    "buy": 20,
    "hold": 16,
@@ -2401,14 +2401,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 64.11,
+   "price": 63.78,
    "tp": 84.5,
-   "upside": 31.8
+   "upside": 32.5
   },
   {
    "rank": 161,
    "ticker": "NEM",
-   "mcap": 1129.5,
+   "mcap": 1122.12,
    "sbuy": 9,
    "buy": 19,
    "hold": 2,
@@ -2416,14 +2416,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 108.69,
+   "price": 107.98,
    "tp": 131.99,
-   "upside": 21.4
+   "upside": 22.2
   },
   {
    "rank": 162,
    "ticker": "DECK",
-   "mcap": 101.94,
+   "mcap": 100.0,
    "sbuy": 9,
    "buy": 16,
    "hold": 25,
@@ -2431,14 +2431,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 76.37,
+   "price": 74.92,
    "tp": 95.2,
-   "upside": 24.7
+   "upside": 27.1
   },
   {
    "rank": 163,
    "ticker": "VRSK",
-   "mcap": 276.39,
+   "mcap": 275.82,
    "sbuy": 9,
    "buy": 14,
    "hold": 17,
@@ -2446,14 +2446,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 215.45,
+   "price": 215.0,
    "tp": 235.64,
-   "upside": 9.4
+   "upside": 9.6
   },
   {
    "rank": 164,
    "ticker": "AMAT",
-   "mcap": 2341.86,
+   "mcap": 2392.79,
    "sbuy": 8,
    "buy": 58,
    "hold": 14,
@@ -2461,14 +2461,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 297.52,
+   "price": 303.99,
    "tp": 539.69,
-   "upside": 81.4
+   "upside": 77.5
   },
   {
    "rank": 165,
    "ticker": "VRT",
-   "mcap": 714.48,
+   "mcap": 722.3,
    "sbuy": 8,
    "buy": 46,
    "hold": 10,
@@ -2476,14 +2476,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 185.55,
+   "price": 187.58,
    "tp": 306.89,
-   "upside": 65.4
+   "upside": 63.6
   },
   {
    "rank": 166,
    "ticker": "RCL",
-   "mcap": 827.66,
+   "mcap": 808.64,
    "sbuy": 8,
    "buy": 40,
    "hold": 9,
@@ -2491,14 +2491,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 309.44,
+   "price": 302.33,
    "tp": 359.0,
-   "upside": 16.0
+   "upside": 18.7
   },
   {
    "rank": 167,
    "ticker": "VST",
-   "mcap": 504.82,
+   "mcap": 502.27,
    "sbuy": 8,
    "buy": 38,
    "hold": 3,
@@ -2506,14 +2506,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 148.74,
+   "price": 147.99,
    "tp": 198.92,
-   "upside": 33.7
+   "upside": 34.4
   },
   {
    "rank": 168,
    "ticker": "UAL",
-   "mcap": 351.83,
+   "mcap": 351.21,
    "sbuy": 8,
    "buy": 38,
    "hold": 4,
@@ -2521,14 +2521,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 108.29,
+   "price": 108.1,
    "tp": 151.83,
-   "upside": 40.2
+   "upside": 40.5
   },
   {
    "rank": 169,
    "ticker": "HD",
-   "mcap": 3316.86,
+   "mcap": 3308.38,
    "sbuy": 8,
    "buy": 36,
    "hold": 28,
@@ -2536,14 +2536,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 332.4,
+   "price": 331.55,
    "tp": 375.66,
-   "upside": 13.0
+   "upside": 13.3
   },
   {
    "rank": 170,
    "ticker": "FDX",
-   "mcap": 729.53,
+   "mcap": 739.98,
    "sbuy": 8,
    "buy": 36,
    "hold": 10,
@@ -2551,14 +2551,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 311.5,
+   "price": 315.96,
    "tp": 357.08,
-   "upside": 14.6
+   "upside": 13.0
   },
   {
    "rank": 171,
    "ticker": "MDT",
-   "mcap": 1156.0,
+   "mcap": 1147.42,
    "sbuy": 8,
    "buy": 34,
    "hold": 19,
@@ -2566,14 +2566,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 94.26,
+   "price": 93.56,
    "tp": 108.0,
-   "upside": 14.6
+   "upside": 15.4
   },
   {
    "rank": 172,
    "ticker": "HWM",
-   "mcap": 993.51,
+   "mcap": 991.84,
    "sbuy": 8,
    "buy": 33,
    "hold": 3,
@@ -2581,14 +2581,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 249.84,
+   "price": 249.42,
    "tp": 296.62,
-   "upside": 18.7
+   "upside": 18.9
   },
   {
    "rank": 173,
    "ticker": "REGN",
-   "mcap": 1085.7,
+   "mcap": 1075.86,
    "sbuy": 8,
    "buy": 32,
    "hold": 17,
@@ -2596,14 +2596,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 1049.51,
+   "price": 1040.0,
    "tp": 1043.98,
-   "upside": -0.5
+   "upside": 0.4
   },
   {
    "rank": 174,
    "ticker": "BKR",
-   "mcap": 484.82,
+   "mcap": 483.53,
    "sbuy": 8,
    "buy": 32,
    "hold": 9,
@@ -2611,14 +2611,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 48.82,
+   "price": 48.69,
    "tp": 68.35,
-   "upside": 40.0
+   "upside": 40.4
   },
   {
    "rank": 175,
    "ticker": "WYNN",
-   "mcap": 82.93,
+   "mcap": 83.2,
    "sbuy": 8,
    "buy": 32,
    "hold": 2,
@@ -2626,14 +2626,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 80.87,
+   "price": 81.13,
    "tp": 112.85,
-   "upside": 39.5
+   "upside": 39.1
   },
   {
    "rank": 176,
    "ticker": "ULTA",
-   "mcap": 257.15,
+   "mcap": 253.61,
    "sbuy": 8,
    "buy": 31,
    "hold": 15,
@@ -2641,14 +2641,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 612.46,
+   "price": 604.03,
    "tp": 696.8,
-   "upside": 13.8
+   "upside": 15.4
   },
   {
    "rank": 177,
    "ticker": "EMR",
-   "mcap": 902.56,
+   "mcap": 904.65,
    "sbuy": 8,
    "buy": 30,
    "hold": 18,
@@ -2656,14 +2656,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 164.39,
+   "price": 164.77,
    "tp": 182.26,
-   "upside": 10.9
+   "upside": 10.6
   },
   {
    "rank": 178,
    "ticker": "HLT",
-   "mcap": 794.96,
+   "mcap": 797.34,
    "sbuy": 8,
    "buy": 30,
    "hold": 18,
@@ -2671,14 +2671,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 357.28,
+   "price": 358.35,
    "tp": 379.7,
-   "upside": 6.3
+   "upside": 6.0
   },
   {
    "rank": 179,
    "ticker": "ETR",
-   "mcap": 509.98,
+   "mcap": 508.89,
    "sbuy": 8,
    "buy": 28,
    "hold": 10,
@@ -2686,14 +2686,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 106.73,
+   "price": 106.5,
    "tp": 122.9,
-   "upside": 15.2
+   "upside": 15.4
   },
   {
    "rank": 180,
    "ticker": "CHRW",
-   "mcap": 170.89,
+   "mcap": 171.01,
    "sbuy": 8,
    "buy": 28,
    "hold": 10,
@@ -2701,14 +2701,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 147.33,
+   "price": 147.44,
    "tp": 179.22,
    "upside": 21.6
   },
   {
    "rank": 181,
    "ticker": "APH",
-   "mcap": 1937.63,
+   "mcap": 1950.72,
    "sbuy": 8,
    "buy": 26,
    "hold": 4,
@@ -2716,14 +2716,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 78.47,
+   "price": 79.0,
    "tp": 109.68,
-   "upside": 39.8
+   "upside": 38.8
   },
   {
    "rank": 182,
    "ticker": "TJX",
-   "mcap": 1527.21,
+   "mcap": 1539.9,
    "sbuy": 8,
    "buy": 26,
    "hold": 12,
@@ -2731,14 +2731,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 139.58,
+   "price": 140.74,
    "tp": 165.15,
-   "upside": 18.3
+   "upside": 17.3
   },
   {
    "rank": 183,
    "ticker": "MLM",
-   "mcap": 402.55,
+   "mcap": 402.89,
    "sbuy": 8,
    "buy": 26,
    "hold": 13,
@@ -2746,14 +2746,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 566.03,
+   "price": 566.5,
    "tp": 630.62,
-   "upside": 11.4
+   "upside": 11.3
   },
   {
    "rank": 184,
    "ticker": "EFX",
-   "mcap": 202.63,
+   "mcap": 203.98,
    "sbuy": 8,
    "buy": 26,
    "hold": 14,
@@ -2761,14 +2761,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 173.16,
+   "price": 174.32,
    "tp": 206.25,
-   "upside": 19.1
+   "upside": 18.3
   },
   {
    "rank": 185,
    "ticker": "GNRC",
-   "mcap": 141.31,
+   "mcap": 142.88,
    "sbuy": 8,
    "buy": 26,
    "hold": 10,
@@ -2776,14 +2776,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 239.55,
+   "price": 242.21,
    "tp": 289.5,
-   "upside": 20.9
+   "upside": 19.5
   },
   {
    "rank": 186,
    "ticker": "MSCI",
-   "mcap": 467.65,
+   "mcap": 466.39,
    "sbuy": 8,
    "buy": 25,
    "hold": 2,
@@ -2791,14 +2791,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 654.05,
+   "price": 652.29,
    "tp": 703.06,
-   "upside": 7.5
+   "upside": 7.8
   },
   {
    "rank": 187,
    "ticker": "CSX",
-   "mcap": 912.67,
+   "mcap": 918.38,
    "sbuy": 8,
    "buy": 24,
    "hold": 14,
@@ -2806,14 +2806,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 49.51,
+   "price": 49.82,
    "tp": 53.46,
-   "upside": 8.0
+   "upside": 7.3
   },
   {
    "rank": 188,
    "ticker": "URI",
-   "mcap": 705.42,
+   "mcap": 703.99,
    "sbuy": 8,
    "buy": 24,
    "hold": 10,
@@ -2821,14 +2821,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 1139.31,
+   "price": 1137.0,
    "tp": 1304.19,
-   "upside": 14.5
+   "upside": 14.7
   },
   {
    "rank": 189,
    "ticker": "NUE",
-   "mcap": 620.31,
+   "mcap": 626.83,
    "sbuy": 8,
    "buy": 24,
    "hold": 0,
@@ -2836,14 +2836,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 275.76,
+   "price": 278.66,
    "tp": 306.19,
-   "upside": 11.0
+   "upside": 9.9
   },
   {
    "rank": 190,
    "ticker": "VICI",
-   "mcap": 265.25,
+   "mcap": 267.01,
    "sbuy": 8,
    "buy": 24,
    "hold": 18,
@@ -2851,14 +2851,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 24.09,
+   "price": 24.25,
    "tp": 29.28,
-   "upside": 21.5
+   "upside": 20.7
   },
   {
    "rank": 191,
    "ticker": "CMI",
-   "mcap": 625.43,
+   "mcap": 620.82,
    "sbuy": 8,
    "buy": 22,
    "hold": 15,
@@ -2866,14 +2866,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 456.52,
+   "price": 453.15,
    "tp": 592.21,
-   "upside": 29.7
+   "upside": 30.7
   },
   {
    "rank": 192,
    "ticker": "DG",
-   "mcap": 304.67,
+   "mcap": 315.4,
    "sbuy": 8,
    "buy": 22,
    "hold": 32,
@@ -2881,14 +2881,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 139.51,
+   "price": 144.42,
    "tp": 148.07,
-   "upside": 6.1
+   "upside": 2.5
   },
   {
    "rank": 193,
    "ticker": "JKHY",
-   "mcap": 110.55,
+   "mcap": 111.06,
    "sbuy": 8,
    "buy": 22,
    "hold": 12,
@@ -2896,14 +2896,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 158.8,
+   "price": 159.53,
    "tp": 198.84,
-   "upside": 25.2
+   "upside": 24.6
   },
   {
    "rank": 194,
    "ticker": "VYLR",
-   "mcap": 451.63,
+   "mcap": 451.03,
    "sbuy": 8,
    "buy": 21,
    "hold": 7,
@@ -2911,644 +2911,644 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 67.68,
+   "price": 67.59,
    "tp": 84.94,
-   "upside": 25.5
+   "upside": 25.7
   },
   {
    "rank": 195,
    "ticker": "APTV",
-   "mcap": 76.07,
+   "mcap": 76.38,
    "sbuy": 8,
    "buy": 20,
    "hold": 12,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 37.58,
+   "price": 37.73,
    "tp": 55.58,
-   "upside": 47.9
+   "upside": 47.3
   },
   {
    "rank": 196,
    "ticker": "AMGN",
-   "mcap": 2577.12,
+   "mcap": 2568.41,
    "sbuy": 8,
    "buy": 17,
    "hold": 35,
    "sell": 6,
    "ssell": 4,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 476.44,
+   "price": 474.83,
    "tp": 445.71,
-   "upside": -6.4
+   "upside": -6.1
   },
   {
    "rank": 197,
    "ticker": "AJG",
-   "mcap": 735.06,
+   "mcap": 737.86,
    "sbuy": 8,
    "buy": 17,
    "hold": 20,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 286.67,
+   "price": 287.76,
    "tp": 304.05,
-   "upside": 6.1
+   "upside": 5.7
   },
   {
    "rank": 198,
    "ticker": "ICE",
-   "mcap": 1016.45,
+   "mcap": 1017.35,
    "sbuy": 8,
    "buy": 16,
    "hold": 6,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 181.88,
+   "price": 182.04,
    "tp": 201.87,
-   "upside": 11.0
+   "upside": 10.9
   },
   {
    "rank": 199,
    "ticker": "EBAY",
-   "mcap": 432.59,
+   "mcap": 427.89,
    "sbuy": 8,
    "buy": 16,
    "hold": 36,
    "sell": 3,
    "ssell": 1,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 98.54,
+   "price": 97.47,
    "tp": 127.26,
-   "upside": 29.1
+   "upside": 30.6
   },
   {
    "rank": 200,
    "ticker": "CCI",
-   "mcap": 390.97,
+   "mcap": 390.72,
    "sbuy": 8,
    "buy": 16,
    "hold": 20,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 91.89,
+   "price": 91.83,
    "tp": 94.84,
-   "upside": 3.2
+   "upside": 3.3
   },
   {
    "rank": 201,
    "ticker": "CSGP",
-   "mcap": 129.39,
+   "mcap": 128.1,
    "sbuy": 8,
    "buy": 16,
    "hold": 17,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 32.16,
+   "price": 31.84,
    "tp": 35.67,
-   "upside": 10.9
+   "upside": 12.0
   },
   {
    "rank": 202,
    "ticker": "IRM",
-   "mcap": 344.18,
+   "mcap": 345.1,
    "sbuy": 8,
    "buy": 15,
    "hold": 1,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 115.56,
+   "price": 115.87,
    "tp": 137.83,
-   "upside": 19.3
+   "upside": 19.0
   },
   {
    "rank": 203,
    "ticker": "SBAC",
-   "mcap": 201.1,
+   "mcap": 201.42,
    "sbuy": 8,
    "buy": 14,
    "hold": 22,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 192.57,
+   "price": 192.88,
    "tp": 222.0,
-   "upside": 15.3
+   "upside": 15.1
   },
   {
    "rank": 204,
    "ticker": "VLO",
-   "mcap": 1019.38,
+   "mcap": 1020.91,
    "sbuy": 8,
    "buy": 12,
    "hold": 16,
    "sell": 4,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 365.52,
+   "price": 366.07,
    "tp": 396.99,
-   "upside": 8.6
+   "upside": 8.4
   },
   {
    "rank": 205,
    "ticker": "ILMN",
-   "mcap": 351.92,
+   "mcap": 354.08,
    "sbuy": 8,
    "buy": 12,
    "hold": 15,
    "sell": 2,
    "ssell": 6,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 232.75,
+   "price": 234.18,
    "tp": 247.33,
-   "upside": 6.3
+   "upside": 5.6
   },
   {
    "rank": 206,
    "ticker": "ADBE",
-   "mcap": 814.6,
+   "mcap": 806.62,
    "sbuy": 8,
    "buy": 10,
    "hold": 47,
    "sell": 11,
    "ssell": 3,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 209.3,
+   "price": 207.25,
    "tp": 232.39,
-   "upside": 11.0
+   "upside": 12.1
   },
   {
    "rank": 207,
    "ticker": "KIM",
-   "mcap": 166.39,
+   "mcap": 167.12,
    "sbuy": 8,
    "buy": 10,
    "hold": 30,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 25.04,
+   "price": 25.15,
    "tp": 27.49,
-   "upside": 9.8
+   "upside": 9.3
   },
   {
    "rank": 208,
    "ticker": "RKT",
-   "mcap": 443.85,
+   "mcap": 443.56,
    "sbuy": 8,
    "buy": 9,
    "hold": 15,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 15.64,
+   "price": 15.63,
    "tp": 16.56,
-   "upside": 5.9
+   "upside": 6.0
   },
   {
    "rank": 209,
    "ticker": "PGR",
-   "mcap": 1330.45,
+   "mcap": 1334.14,
    "sbuy": 8,
    "buy": 8,
    "hold": 28,
    "sell": 4,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 230.46,
+   "price": 231.1,
    "tp": 233.67,
-   "upside": 1.4
+   "upside": 1.1
   },
   {
    "rank": 210,
    "ticker": "HSIC",
-   "mcap": 95.65,
+   "mcap": 95.06,
    "sbuy": 8,
    "buy": 8,
    "hold": 14,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 86.53,
+   "price": 86.0,
    "tp": 97.2,
-   "upside": 12.3
+   "upside": 13.0
   },
   {
    "rank": 211,
    "ticker": "CPRT",
-   "mcap": 297.79,
+   "mcap": 296.22,
    "sbuy": 8,
    "buy": 7,
    "hold": 9,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 34.14,
+   "price": 33.96,
    "tp": 38.55,
-   "upside": 12.9
+   "upside": 13.5
   },
   {
    "rank": 212,
    "ticker": "MTB",
-   "mcap": 275.49,
+   "mcap": 275.16,
    "sbuy": 8,
    "buy": 7,
    "hold": 24,
    "sell": 4,
    "ssell": 1,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 192.07,
+   "price": 191.84,
    "tp": 240.88,
-   "upside": 25.4
+   "upside": 25.6
   },
   {
    "rank": 213,
    "ticker": "LYB",
-   "mcap": 152.34,
+   "mcap": 153.48,
    "sbuy": 8,
    "buy": 4,
    "hold": 22,
    "sell": 4,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 47.13,
+   "price": 47.48,
    "tp": 65.44,
-   "upside": 38.8
+   "upside": 37.8
   },
   {
    "rank": 214,
    "ticker": "PLTR",
-   "mcap": 5015.61,
+   "mcap": 4983.32,
    "sbuy": 7,
    "buy": 47,
    "hold": 15,
    "sell": 2,
    "ssell": 3,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 208.16,
+   "price": 206.82,
    "tp": 224.84,
-   "upside": 8.0
+   "upside": 8.7
   },
   {
    "rank": 215,
    "ticker": "BIIB",
-   "mcap": 450.01,
+   "mcap": 448.81,
    "sbuy": 7,
    "buy": 42,
    "hold": 20,
    "sell": 1,
    "ssell": 2,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 304.43,
+   "price": 303.62,
    "tp": 299.32,
-   "upside": -1.7
+   "upside": -1.4
   },
   {
    "rank": 216,
    "ticker": "WAT",
-   "mcap": 477.79,
+   "mcap": 476.74,
    "sbuy": 7,
    "buy": 32,
    "hold": 8,
    "sell": 0,
    "ssell": 2,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 486.12,
+   "price": 485.06,
    "tp": 516.94,
-   "upside": 6.3
+   "upside": 6.6
   },
   {
    "rank": 217,
    "ticker": "IQV",
-   "mcap": 455.95,
+   "mcap": 453.86,
    "sbuy": 7,
    "buy": 32,
    "hold": 5,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 276.67,
+   "price": 275.4,
    "tp": 311.45,
-   "upside": 12.6
+   "upside": 13.1
   },
   {
    "rank": 218,
    "ticker": "CSCO",
-   "mcap": 5252.52,
+   "mcap": 5211.92,
    "sbuy": 7,
    "buy": 30,
    "hold": 19,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 133.23,
+   "price": 132.2,
    "tp": 129.04,
-   "upside": -3.1
+   "upside": -2.4
   },
   {
    "rank": 219,
    "ticker": "CASY",
-   "mcap": 289.11,
+   "mcap": 286.17,
    "sbuy": 7,
    "buy": 27,
    "hold": 10,
    "sell": 1,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 783.73,
+   "price": 775.77,
    "tp": 792.5,
-   "upside": 1.1
+   "upside": 2.2
   },
   {
    "rank": 220,
    "ticker": "SRE",
-   "mcap": 518.98,
+   "mcap": 517.87,
    "sbuy": 7,
    "buy": 26,
    "hold": 9,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 79.34,
+   "price": 79.17,
    "tp": 96.95,
-   "upside": 22.2
+   "upside": 22.5
   },
   {
    "rank": 221,
    "ticker": "NBIS",
-   "mcap": 278.76,
+   "mcap": 274.92,
    "sbuy": 7,
    "buy": 25,
    "hold": 12,
    "sell": 2,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 95.17,
+   "price": 93.86,
    "tp": 218.27,
-   "upside": 129.3
+   "upside": 132.5
   },
   {
    "rank": 222,
    "ticker": "AEP",
-   "mcap": 690.08,
+   "mcap": 691.0,
    "sbuy": 7,
    "buy": 23,
    "hold": 16,
    "sell": 0,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 126.73,
+   "price": 126.9,
    "tp": 141.86,
-   "upside": 11.9
+   "upside": 11.8
   },
   {
    "rank": 223,
    "ticker": "GD",
-   "mcap": 1030.42,
+   "mcap": 1028.5,
    "sbuy": 7,
    "buy": 20,
    "hold": 20,
    "sell": 3,
    "ssell": 0,
-   "change": 2,
+   "change": 0,
    "new": false,
-   "price": 381.32,
+   "price": 380.61,
    "tp": 413.24,
-   "upside": 8.4
+   "upside": 8.6
   },
   {
    "rank": 224,
    "ticker": "BX",
-   "mcap": 914.59,
+   "mcap": 911.27,
    "sbuy": 7,
    "buy": 20,
    "hold": 23,
    "sell": 0,
    "ssell": 0,
-   "change": -29,
+   "change": 0,
    "new": false,
-   "price": 115.67,
+   "price": 115.25,
    "tp": 139.13,
-   "upside": 20.3
+   "upside": 20.7
   },
   {
    "rank": 225,
    "ticker": "AKAM",
-   "mcap": 171.04,
+   "mcap": 169.17,
    "sbuy": 7,
    "buy": 20,
    "hold": 20,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 118.59,
+   "price": 117.29,
    "tp": 130.28,
-   "upside": 9.9
+   "upside": 11.1
   },
   {
    "rank": 226,
    "ticker": "PSX",
-   "mcap": 986.14,
+   "mcap": 990.63,
    "sbuy": 7,
    "buy": 18,
    "hold": 15,
    "sell": 0,
    "ssell": 2,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 252.81,
+   "price": 253.96,
    "tp": 282.22,
-   "upside": 11.6
+   "upside": 11.1
   },
   {
    "rank": 227,
    "ticker": "KEYS",
-   "mcap": 524.08,
+   "mcap": 523.55,
    "sbuy": 7,
    "buy": 14,
    "hold": 3,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 307.63,
+   "price": 307.32,
    "tp": 382.67,
-   "upside": 24.4
+   "upside": 24.5
   },
   {
    "rank": 228,
    "ticker": "FE",
-   "mcap": 268.03,
+   "mcap": 268.85,
    "sbuy": 7,
    "buy": 14,
    "hold": 15,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 45.8,
+   "price": 45.94,
    "tp": 51.68,
-   "upside": 12.8
+   "upside": 12.5
   },
   {
    "rank": 229,
    "ticker": "BXP",
-   "mcap": 101.98,
+   "mcap": 102.66,
    "sbuy": 7,
    "buy": 14,
    "hold": 23,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 63.85,
+   "price": 64.28,
    "tp": 71.8,
-   "upside": 12.5
+   "upside": 11.7
   },
   {
    "rank": 230,
    "ticker": "XOM",
-   "mcap": 6533.28,
+   "mcap": 6583.86,
    "sbuy": 7,
    "buy": 13,
    "hold": 33,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 160.16,
+   "price": 161.4,
    "tp": 183.57,
-   "upside": 14.6
+   "upside": 13.7
   },
   {
    "rank": 231,
    "ticker": "BMY",
-   "mcap": 1155.52,
+   "mcap": 1163.7,
    "sbuy": 7,
    "buy": 12,
    "hold": 33,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 56.53,
+   "price": 56.93,
    "tp": 64.12,
-   "upside": 13.4
+   "upside": 12.6
   },
   {
    "rank": 232,
    "ticker": "F",
-   "mcap": 509.14,
+   "mcap": 501.15,
    "sbuy": 7,
    "buy": 12,
    "hold": 23,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 12.75,
+   "price": 12.55,
    "tp": 15.02,
-   "upside": 17.8
+   "upside": 19.7
   },
   {
    "rank": 233,
    "ticker": "IDXX",
-   "mcap": 576.83,
+   "mcap": 575.22,
    "sbuy": 7,
    "buy": 10,
    "hold": 9,
    "sell": 2,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 732.14,
+   "price": 730.1,
    "tp": 724.67,
-   "upside": -1.0
+   "upside": -0.7
   },
   {
    "rank": 234,
    "ticker": "EG",
-   "mcap": 149.38,
+   "mcap": 150.29,
    "sbuy": 7,
    "buy": 6,
    "hold": 21,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 403.25,
+   "price": 405.71,
    "tp": 440.69,
-   "upside": 9.3
+   "upside": 8.6
   },
   {
    "rank": 235,
    "ticker": "ZTS",
-   "mcap": 342.73,
+   "mcap": 342.65,
    "sbuy": 7,
    "buy": 4,
    "hold": 21,
    "sell": 0,
    "ssell": 0,
-   "change": 1,
+   "change": 0,
    "new": false,
-   "price": 84.35,
+   "price": 84.33,
    "tp": 90.08,
    "upside": 6.8
   },
   {
    "rank": 236,
    "ticker": "BR",
-   "mcap": 224.29,
+   "mcap": 223.29,
    "sbuy": 7,
    "buy": 3,
    "hold": 11,
    "sell": 0,
    "ssell": 0,
-   "change": -21,
+   "change": 0,
    "new": false,
-   "price": 198.3,
+   "price": 197.42,
    "tp": 213.7,
-   "upside": 7.8
+   "upside": 8.2
   },
   {
    "rank": 237,
    "ticker": "TTWO",
-   "mcap": 395.49,
+   "mcap": 393.52,
    "sbuy": 6,
    "buy": 50,
    "hold": 0,
@@ -3556,14 +3556,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 211.25,
+   "price": 210.2,
    "tp": 290.55,
-   "upside": 37.5
+   "upside": 38.2
   },
   {
    "rank": 238,
    "ticker": "TMO",
-   "mcap": 2698.36,
+   "mcap": 2694.58,
    "sbuy": 6,
    "buy": 42,
    "hold": 8,
@@ -3571,14 +3571,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 728.27,
+   "price": 727.25,
    "tp": 766.01,
-   "upside": 5.2
+   "upside": 5.3
   },
   {
    "rank": 239,
    "ticker": "PDD",
-   "mcap": 1282.91,
+   "mcap": 1271.66,
    "sbuy": 6,
    "buy": 41,
    "hold": 21,
@@ -3586,14 +3586,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 90.13,
-   "tp": 114.03,
-   "upside": 26.5
+   "price": 89.34,
+   "tp": 114.18,
+   "upside": 27.8
   },
   {
    "rank": 240,
    "ticker": "CMG",
-   "mcap": 470.19,
+   "mcap": 466.02,
    "sbuy": 6,
    "buy": 38,
    "hold": 27,
@@ -3601,14 +3601,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 37.17,
+   "price": 36.84,
    "tp": 41.31,
-   "upside": 11.1
+   "upside": 12.1
   },
   {
    "rank": 241,
    "ticker": "DHR",
-   "mcap": 1684.89,
+   "mcap": 1682.14,
    "sbuy": 6,
    "buy": 36,
    "hold": 8,
@@ -3616,14 +3616,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 239.49,
+   "price": 239.1,
    "tp": 263.57,
-   "upside": 10.1
+   "upside": 10.2
   },
   {
    "rank": 242,
    "ticker": "MCHP",
-   "mcap": 366.26,
+   "mcap": 370.29,
    "sbuy": 6,
    "buy": 36,
    "hold": 10,
@@ -3631,14 +3631,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 67.3,
+   "price": 68.04,
    "tp": 84.48,
-   "upside": 25.5
+   "upside": 24.2
   },
   {
    "rank": 243,
    "ticker": "LITE",
-   "mcap": 573.43,
+   "mcap": 574.53,
    "sbuy": 6,
    "buy": 34,
    "hold": 11,
@@ -3646,14 +3646,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 632.33,
+   "price": 633.54,
    "tp": 1027.07,
-   "upside": 62.4
+   "upside": 62.1
   },
   {
    "rank": 244,
    "ticker": "LYV",
-   "mcap": 465.5,
+   "mcap": 460.39,
    "sbuy": 6,
    "buy": 34,
    "hold": 6,
@@ -3661,14 +3661,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 197.5,
+   "price": 195.33,
    "tp": 204.33,
-   "upside": 3.5
+   "upside": 4.6
   },
   {
    "rank": 245,
    "ticker": "GE",
-   "mcap": 3721.31,
+   "mcap": 3712.11,
    "sbuy": 6,
    "buy": 33,
    "hold": 6,
@@ -3676,14 +3676,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 360.12,
+   "price": 359.23,
    "tp": 379.27,
-   "upside": 5.3
+   "upside": 5.6
   },
   {
    "rank": 246,
    "ticker": "DRI",
-   "mcap": 277.04,
+   "mcap": 278.31,
    "sbuy": 6,
    "buy": 32,
    "hold": 19,
@@ -3691,14 +3691,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 244.86,
+   "price": 245.98,
    "tp": 259.27,
-   "upside": 5.9
+   "upside": 5.4
   },
   {
    "rank": 247,
    "ticker": "EQT",
-   "mcap": 304.96,
+   "mcap": 293.95,
    "sbuy": 6,
    "buy": 31,
    "hold": 10,
@@ -3706,14 +3706,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 48.75,
+   "price": 46.99,
    "tp": 64.96,
-   "upside": 33.3
+   "upside": 38.2
   },
   {
    "rank": 248,
    "ticker": "TKO",
-   "mcap": 164.48,
+   "mcap": 163.26,
    "sbuy": 6,
    "buy": 31,
    "hold": 7,
@@ -3721,14 +3721,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 227.05,
+   "price": 225.37,
    "tp": 233.67,
-   "upside": 2.9
+   "upside": 3.7
   },
   {
    "rank": 249,
    "ticker": "MCD",
-   "mcap": 2025.81,
+   "mcap": 2031.32,
    "sbuy": 6,
    "buy": 28,
    "hold": 33,
@@ -3736,14 +3736,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 287.03,
+   "price": 287.81,
    "tp": 298.7,
-   "upside": 4.1
+   "upside": 3.8
   },
   {
    "rank": 250,
    "ticker": "UNP",
-   "mcap": 1723.92,
+   "mcap": 1740.68,
    "sbuy": 6,
    "buy": 28,
    "hold": 14,
@@ -3751,14 +3751,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 290.1,
+   "price": 292.92,
    "tp": 332.75,
-   "upside": 14.7
+   "upside": 13.6
   },
   {
    "rank": 251,
    "ticker": "NOC",
-   "mcap": 827.16,
+   "mcap": 824.34,
    "sbuy": 6,
    "buy": 28,
    "hold": 18,
@@ -3766,14 +3766,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 582.24,
+   "price": 580.26,
    "tp": 632.92,
-   "upside": 8.7
+   "upside": 9.1
   },
   {
    "rank": 252,
    "ticker": "TT",
-   "mcap": 869.74,
+   "mcap": 861.99,
    "sbuy": 6,
    "buy": 27,
    "hold": 19,
@@ -3781,14 +3781,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 397.33,
+   "price": 393.79,
    "tp": 499.12,
-   "upside": 25.6
+   "upside": 26.7
   },
   {
    "rank": 253,
    "ticker": "MPWR",
-   "mcap": 699.95,
+   "mcap": 704.54,
    "sbuy": 6,
    "buy": 27,
    "hold": 0,
@@ -3796,14 +3796,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1435.27,
+   "price": 1444.68,
    "tp": 1831.36,
-   "upside": 27.6
+   "upside": 26.8
   },
   {
    "rank": 254,
    "ticker": "MNST",
-   "mcap": 871.48,
+   "mcap": 868.16,
    "sbuy": 6,
    "buy": 26,
    "hold": 19,
@@ -3811,14 +3811,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 44.52,
+   "price": 44.35,
    "tp": 50.4,
-   "upside": 13.2
+   "upside": 13.6
   },
   {
    "rank": 255,
    "ticker": "USB",
-   "mcap": 834.58,
+   "mcap": 833.17,
    "sbuy": 6,
    "buy": 26,
    "hold": 16,
@@ -3826,14 +3826,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 53.56,
+   "price": 53.47,
    "tp": 68.14,
-   "upside": 27.2
+   "upside": 27.4
   },
   {
    "rank": 256,
    "ticker": "FERG",
-   "mcap": 468.42,
+   "mcap": 470.6,
    "sbuy": 6,
    "buy": 26,
    "hold": 16,
@@ -3841,14 +3841,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 241.89,
+   "price": 243.02,
    "tp": 292.0,
-   "upside": 20.7
+   "upside": 20.2
   },
   {
    "rank": 257,
    "ticker": "ELV",
-   "mcap": 837.28,
+   "mcap": 842.92,
    "sbuy": 6,
    "buy": 25,
    "hold": 13,
@@ -3856,14 +3856,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 387.53,
+   "price": 390.14,
    "tp": 482.38,
-   "upside": 24.5
+   "upside": 23.6
   },
   {
    "rank": 258,
    "ticker": "A",
-   "mcap": 522.41,
+   "mcap": 520.97,
    "sbuy": 6,
    "buy": 25,
    "hold": 14,
@@ -3871,14 +3871,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 185.35,
+   "price": 184.84,
    "tp": 201.61,
-   "upside": 8.8
+   "upside": 9.1
   },
   {
    "rank": 259,
    "ticker": "WST",
-   "mcap": 267.19,
+   "mcap": 264.96,
    "sbuy": 6,
    "buy": 25,
    "hold": 1,
@@ -3886,14 +3886,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 383.56,
+   "price": 380.36,
    "tp": 460.0,
-   "upside": 19.9
+   "upside": 20.9
   },
   {
    "rank": 260,
    "ticker": "FOXA",
-   "mcap": 420.99,
+   "mcap": 419.34,
    "sbuy": 6,
    "buy": 24,
    "hold": 13,
@@ -3901,14 +3901,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 74.13,
+   "price": 73.84,
    "tp": 81.48,
-   "upside": 9.9
+   "upside": 10.3
   },
   {
    "rank": 261,
    "ticker": "JBHT",
-   "mcap": 209.11,
+   "mcap": 210.99,
    "sbuy": 6,
    "buy": 24,
    "hold": 15,
@@ -3916,14 +3916,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 224.32,
+   "price": 226.34,
    "tp": 277.3,
-   "upside": 23.6
+   "upside": 22.5
   },
   {
    "rank": 262,
    "ticker": "SHW",
-   "mcap": 837.9,
+   "mcap": 832.92,
    "sbuy": 6,
    "buy": 23,
    "hold": 29,
@@ -3931,14 +3931,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 346.83,
+   "price": 344.77,
    "tp": 377.12,
-   "upside": 8.7
+   "upside": 9.4
   },
   {
    "rank": 263,
    "ticker": "LHX",
-   "mcap": 511.59,
+   "mcap": 508.91,
    "sbuy": 6,
    "buy": 23,
    "hold": 18,
@@ -3946,14 +3946,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 274.75,
+   "price": 273.31,
    "tp": 323.24,
-   "upside": 17.6
+   "upside": 18.3
   },
   {
    "rank": 264,
    "ticker": "CRL",
-   "mcap": 172.64,
+   "mcap": 173.17,
    "sbuy": 6,
    "buy": 23,
    "hold": 4,
@@ -3961,14 +3961,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 360.28,
+   "price": 361.4,
    "tp": 359.6,
-   "upside": -0.2
+   "upside": -0.5
   },
   {
    "rank": 265,
    "ticker": "LMT",
-   "mcap": 1443.29,
+   "mcap": 1440.57,
    "sbuy": 6,
    "buy": 22,
    "hold": 22,
@@ -3976,14 +3976,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 624.79,
+   "price": 623.61,
    "tp": 665.25,
-   "upside": 6.5
+   "upside": 6.7
   },
   {
    "rank": 266,
    "ticker": "CAH",
-   "mcap": 644.52,
+   "mcap": 646.65,
    "sbuy": 6,
    "buy": 22,
    "hold": 6,
@@ -3991,14 +3991,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 278.85,
+   "price": 279.77,
    "tp": 301.2,
-   "upside": 8.0
+   "upside": 7.7
   },
   {
    "rank": 267,
    "ticker": "STZ",
-   "mcap": 226.57,
+   "mcap": 221.55,
    "sbuy": 6,
    "buy": 22,
    "hold": 20,
@@ -4006,14 +4006,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 133.89,
+   "price": 130.92,
    "tp": 156.17,
-   "upside": 16.6
+   "upside": 19.3
   },
   {
    "rank": 268,
    "ticker": "HON",
-   "mcap": 744.14,
+   "mcap": 745.48,
    "sbuy": 6,
    "buy": 21,
    "hold": 19,
@@ -4021,14 +4021,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 234.48,
+   "price": 234.9,
    "tp": 255.39,
-   "upside": 8.9
+   "upside": 8.7
   },
   {
    "rank": 269,
    "ticker": "LVS",
-   "mcap": 219.89,
+   "mcap": 220.61,
    "sbuy": 6,
    "buy": 21,
    "hold": 15,
@@ -4036,14 +4036,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 36.61,
+   "price": 36.73,
    "tp": 46.01,
-   "upside": 25.7
+   "upside": 25.3
   },
   {
    "rank": 270,
    "ticker": "IBM",
-   "mcap": 2689.15,
+   "mcap": 2663.26,
    "sbuy": 6,
    "buy": 20,
    "hold": 22,
@@ -4051,14 +4051,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 284.53,
+   "price": 281.79,
    "tp": 276.35,
-   "upside": -2.9
+   "upside": -1.9
   },
   {
    "rank": 271,
    "ticker": "T",
-   "mcap": 1646.39,
+   "mcap": 1649.09,
    "sbuy": 6,
    "buy": 20,
    "hold": 18,
@@ -4066,14 +4066,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 24.44,
+   "price": 24.48,
    "tp": 27.5,
-   "upside": 12.5
+   "upside": 12.3
   },
   {
    "rank": 272,
    "ticker": "MCK",
-   "mcap": 1261.78,
+   "mcap": 1268.29,
    "sbuy": 6,
    "buy": 20,
    "hold": 6,
@@ -4081,14 +4081,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1092.86,
+   "price": 1098.5,
    "tp": 1174.5,
-   "upside": 7.5
+   "upside": 6.9
   },
   {
    "rank": 273,
    "ticker": "YUM",
-   "mcap": 450.35,
+   "mcap": 444.56,
    "sbuy": 6,
    "buy": 20,
    "hold": 26,
@@ -4096,14 +4096,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 167.88,
+   "price": 165.72,
    "tp": 176.35,
-   "upside": 5.0
+   "upside": 6.4
   },
   {
    "rank": 274,
    "ticker": "NI",
-   "mcap": 209.38,
+   "mcap": 209.76,
    "sbuy": 6,
    "buy": 20,
    "hold": 8,
@@ -4111,14 +4111,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 43.65,
+   "price": 43.73,
    "tp": 48.59,
-   "upside": 11.3
+   "upside": 11.1
   },
   {
    "rank": 275,
    "ticker": "TDG",
-   "mcap": 708.73,
+   "mcap": 711.96,
    "sbuy": 6,
    "buy": 19,
    "hold": 22,
@@ -4126,14 +4126,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1298.29,
+   "price": 1304.19,
    "tp": 1460.76,
-   "upside": 12.5
+   "upside": 12.0
   },
   {
    "rank": 276,
    "ticker": "PM",
-   "mcap": 2873.69,
+   "mcap": 2894.42,
    "sbuy": 6,
    "buy": 18,
    "hold": 10,
@@ -4141,14 +4141,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 184.37,
+   "price": 185.7,
    "tp": 212.5,
-   "upside": 15.3
+   "upside": 14.4
   },
   {
    "rank": 277,
    "ticker": "AON",
-   "mcap": 697.57,
+   "mcap": 700.67,
    "sbuy": 6,
    "buy": 18,
    "hold": 14,
@@ -4156,14 +4156,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 328.8,
+   "price": 330.26,
    "tp": 367.84,
-   "upside": 11.9
+   "upside": 11.4
   },
   {
    "rank": 278,
    "ticker": "OXY",
-   "mcap": 525.34,
+   "mcap": 530.54,
    "sbuy": 6,
    "buy": 18,
    "hold": 33,
@@ -4171,14 +4171,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 52.54,
+   "price": 53.06,
    "tp": 69.54,
-   "upside": 32.4
+   "upside": 31.1
   },
   {
    "rank": 279,
    "ticker": "ROK",
-   "mcap": 443.79,
+   "mcap": 444.46,
    "sbuy": 6,
    "buy": 18,
    "hold": 29,
@@ -4186,14 +4186,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 404.33,
+   "price": 404.94,
    "tp": 441.4,
-   "upside": 9.2
+   "upside": 9.0
   },
   {
    "rank": 280,
    "ticker": "FLEX",
-   "mcap": 315.19,
+   "mcap": 315.33,
    "sbuy": 6,
    "buy": 18,
    "hold": 0,
@@ -4201,14 +4201,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 85.31,
+   "price": 85.35,
    "tp": 142.45,
-   "upside": 67.0
+   "upside": 66.9
   },
   {
    "rank": 281,
    "ticker": "XYL",
-   "mcap": 225.92,
+   "mcap": 225.57,
    "sbuy": 6,
    "buy": 18,
    "hold": 16,
@@ -4216,14 +4216,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 98.51,
+   "price": 98.36,
    "tp": 125.0,
-   "upside": 26.9
+   "upside": 27.1
   },
   {
    "rank": 282,
    "ticker": "KEY",
-   "mcap": 191.87,
+   "mcap": 191.66,
    "sbuy": 6,
    "buy": 18,
    "hold": 17,
@@ -4231,14 +4231,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 18.17,
+   "price": 18.15,
    "tp": 24.25,
-   "upside": 33.5
+   "upside": 33.6
   },
   {
    "rank": 283,
    "ticker": "CTSH",
-   "mcap": 271.08,
+   "mcap": 272.96,
    "sbuy": 6,
    "buy": 17,
    "hold": 37,
@@ -4246,14 +4246,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 60.64,
+   "price": 61.06,
    "tp": 69.97,
-   "upside": 15.4
+   "upside": 14.6
   },
   {
    "rank": 284,
    "ticker": "PODD",
-   "mcap": 99.82,
+   "mcap": 99.8,
    "sbuy": 6,
    "buy": 17,
    "hold": 30,
@@ -4261,14 +4261,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 143.9,
+   "price": 143.86,
    "tp": 167.36,
    "upside": 16.3
   },
   {
    "rank": 285,
    "ticker": "ZBRA",
-   "mcap": 153.47,
+   "mcap": 157.51,
    "sbuy": 6,
    "buy": 16,
    "hold": 12,
@@ -4276,14 +4276,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 325.92,
+   "price": 334.51,
    "tp": 410.19,
-   "upside": 25.9
+   "upside": 22.6
   },
   {
    "rank": 286,
    "ticker": "PCAR",
-   "mcap": 566.15,
+   "mcap": 565.78,
    "sbuy": 6,
    "buy": 15,
    "hold": 17,
@@ -4291,14 +4291,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 107.53,
+   "price": 107.46,
    "tp": 125.91,
-   "upside": 17.1
+   "upside": 17.2
   },
   {
    "rank": 287,
    "ticker": "DLTR",
-   "mcap": 273.88,
+   "mcap": 285.54,
    "sbuy": 6,
    "buy": 15,
    "hold": 30,
@@ -4306,14 +4306,14 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 147.31,
+   "price": 153.58,
    "tp": 153.42,
-   "upside": 4.1
+   "upside": -0.1
   },
   {
    "rank": 288,
    "ticker": "COR",
-   "mcap": 691.61,
+   "mcap": 695.57,
    "sbuy": 6,
    "buy": 14,
    "hold": 8,
@@ -4321,14 +4321,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 363.28,
+   "price": 365.36,
    "tp": 392.08,
-   "upside": 7.9
+   "upside": 7.3
   },
   {
    "rank": 289,
    "ticker": "EXR",
-   "mcap": 332.14,
+   "mcap": 331.86,
    "sbuy": 6,
    "buy": 14,
    "hold": 22,
@@ -4336,14 +4336,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 159.13,
+   "price": 159.0,
    "tp": 168.3,
    "upside": 5.8
   },
   {
    "rank": 290,
    "ticker": "TDY",
-   "mcap": 307.18,
+   "mcap": 306.92,
    "sbuy": 6,
    "buy": 14,
    "hold": 6,
@@ -4351,14 +4351,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 667.25,
+   "price": 666.7,
    "tp": 770.62,
-   "upside": 15.5
+   "upside": 15.6
   },
   {
    "rank": 291,
    "ticker": "Q",
-   "mcap": 225.08,
+   "mcap": 229.32,
    "sbuy": 6,
    "buy": 14,
    "hold": 0,
@@ -4366,14 +4366,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 107.67,
+   "price": 109.7,
    "tp": 168.1,
-   "upside": 56.1
+   "upside": 53.2
   },
   {
    "rank": 292,
    "ticker": "FDXF",
-   "mcap": 186.51,
+   "mcap": 187.5,
    "sbuy": 6,
    "buy": 14,
    "hold": 11,
@@ -4381,14 +4381,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 124.74,
+   "price": 125.4,
    "tp": 144.31,
-   "upside": 15.7
+   "upside": 15.1
   },
   {
    "rank": 293,
    "ticker": "J",
-   "mcap": 171.18,
+   "mcap": 170.29,
    "sbuy": 6,
    "buy": 14,
    "hold": 12,
@@ -4396,14 +4396,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 147.57,
+   "price": 146.8,
    "tp": 173.4,
-   "upside": 17.5
+   "upside": 18.1
   },
   {
    "rank": 294,
    "ticker": "SJM",
-   "mcap": 138.96,
+   "mcap": 139.81,
    "sbuy": 6,
    "buy": 14,
    "hold": 19,
@@ -4411,14 +4411,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 129.93,
+   "price": 130.72,
    "tp": 144.06,
-   "upside": 10.9
+   "upside": 10.2
   },
   {
    "rank": 295,
    "ticker": "OKE",
-   "mcap": 598.3,
+   "mcap": 596.22,
    "sbuy": 6,
    "buy": 13,
    "hold": 27,
@@ -4426,14 +4426,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 94.9,
-   "tp": 101.62,
-   "upside": 7.1
+   "price": 94.57,
+   "tp": 101.67,
+   "upside": 7.5
   },
   {
    "rank": 296,
    "ticker": "BNY",
-   "mcap": 955.78,
+   "mcap": 955.85,
    "sbuy": 6,
    "buy": 12,
    "hold": 16,
@@ -4441,14 +4441,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 142.04,
+   "price": 142.05,
    "tp": 164.1,
    "upside": 15.5
   },
   {
    "rank": 297,
    "ticker": "IP",
-   "mcap": 159.41,
+   "mcap": 161.79,
    "sbuy": 6,
    "buy": 12,
    "hold": 6,
@@ -4456,14 +4456,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 30.1,
+   "price": 30.55,
    "tp": 37.06,
-   "upside": 23.1
+   "upside": 21.3
   },
   {
    "rank": 298,
    "ticker": "FICO",
-   "mcap": 135.81,
+   "mcap": 136.92,
    "sbuy": 6,
    "buy": 12,
    "hold": 20,
@@ -4471,14 +4471,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 635.17,
+   "price": 640.4,
    "tp": 779.33,
-   "upside": 22.7
+   "upside": 21.7
   },
   {
    "rank": 299,
    "ticker": "FISV",
-   "mcap": 269.48,
+   "mcap": 271.5,
    "sbuy": 6,
    "buy": 10,
    "hold": 59,
@@ -4486,14 +4486,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 50.65,
+   "price": 51.03,
    "tp": 64.83,
-   "upside": 28.0
+   "upside": 27.0
   },
   {
    "rank": 300,
    "ticker": "ROL",
-   "mcap": 184.86,
+   "mcap": 185.05,
    "sbuy": 6,
    "buy": 10,
    "hold": 18,
@@ -4501,14 +4501,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 38.67,
+   "price": 38.71,
    "tp": 39.24,
-   "upside": 1.5
+   "upside": 1.4
   },
   {
    "rank": 301,
    "ticker": "BG",
-   "mcap": 168.72,
+   "mcap": 171.18,
    "sbuy": 6,
    "buy": 10,
    "hold": 2,
@@ -4516,14 +4516,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 87.81,
+   "price": 89.09,
    "tp": 137.56,
-   "upside": 56.7
+   "upside": 54.4
   },
   {
    "rank": 302,
    "ticker": "NWS",
-   "mcap": 162.93,
+   "mcap": 162.56,
    "sbuy": 6,
    "buy": 10,
    "hold": 2,
@@ -4531,14 +4531,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 30.42,
+   "price": 30.35,
    "tp": null,
    "upside": null
   },
   {
    "rank": 303,
    "ticker": "DOC",
-   "mcap": 144.74,
+   "mcap": 144.32,
    "sbuy": 6,
    "buy": 10,
    "hold": 28,
@@ -4546,14 +4546,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 20.99,
+   "price": 20.93,
    "tp": 22.5,
-   "upside": 7.2
+   "upside": 7.5
   },
   {
    "rank": 304,
    "ticker": "NWSA",
-   "mcap": 143.92,
+   "mcap": 143.55,
    "sbuy": 6,
    "buy": 10,
    "hold": 2,
@@ -4561,14 +4561,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 26.87,
+   "price": 26.8,
    "tp": 36.37,
-   "upside": 35.4
+   "upside": 35.7
   },
   {
    "rank": 305,
    "ticker": "ALGN",
-   "mcap": 103.78,
+   "mcap": 102.86,
    "sbuy": 6,
    "buy": 10,
    "hold": 14,
@@ -4576,14 +4576,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 147.23,
+   "price": 145.93,
    "tp": 184.79,
-   "upside": 25.5
+   "upside": 26.6
   },
   {
    "rank": 306,
    "ticker": "MPC",
-   "mcap": 996.93,
+   "mcap": 994.87,
    "sbuy": 6,
    "buy": 9,
    "hold": 20,
@@ -4591,14 +4591,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 366.14,
+   "price": 365.38,
    "tp": 420.17,
-   "upside": 14.8
+   "upside": 15.0
   },
   {
    "rank": 307,
    "ticker": "OMC",
-   "mcap": 248.97,
+   "mcap": 247.2,
    "sbuy": 6,
    "buy": 9,
    "hold": 8,
@@ -4606,14 +4606,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 91.25,
+   "price": 90.6,
    "tp": 104.27,
-   "upside": 14.3
+   "upside": 15.1
   },
   {
    "rank": 308,
    "ticker": "KMB",
-   "mcap": 634.23,
+   "mcap": 631.41,
    "sbuy": 6,
    "buy": 8,
    "hold": 20,
@@ -4621,14 +4621,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 103.35,
+   "price": 102.89,
    "tp": 118.06,
-   "upside": 14.2
+   "upside": 14.7
   },
   {
    "rank": 309,
    "ticker": "AIZ",
-   "mcap": 149.86,
+   "mcap": 149.99,
    "sbuy": 6,
    "buy": 8,
    "hold": 0,
@@ -4636,14 +4636,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 305.41,
+   "price": 305.68,
    "tp": 357.83,
-   "upside": 17.2
+   "upside": 17.1
   },
   {
    "rank": 310,
    "ticker": "MKC",
-   "mcap": 129.39,
+   "mcap": 129.64,
    "sbuy": 6,
    "buy": 8,
    "hold": 18,
@@ -4651,14 +4651,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 48.09,
+   "price": 48.18,
    "tp": 54.09,
-   "upside": 12.5
+   "upside": 12.3
   },
   {
    "rank": 311,
    "ticker": "GL",
-   "mcap": 107.79,
+   "mcap": 107.82,
    "sbuy": 6,
    "buy": 8,
    "hold": 8,
@@ -4666,14 +4666,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 142.88,
+   "price": 142.92,
    "tp": 184.0,
-   "upside": 28.8
+   "upside": 28.7
   },
   {
    "rank": 312,
    "ticker": "PYPL",
-   "mcap": 474.89,
+   "mcap": 471.9,
    "sbuy": 6,
    "buy": 6,
    "hold": 66,
@@ -4681,14 +4681,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 57.17,
+   "price": 56.81,
    "tp": 56.96,
-   "upside": -0.4
+   "upside": 0.3
   },
   {
    "rank": 313,
    "ticker": "SKYD",
-   "mcap": 442.38,
+   "mcap": 449.94,
    "sbuy": 6,
    "buy": 6,
    "hold": 24,
@@ -4696,14 +4696,14 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 8.77,
+   "price": 8.92,
    "tp": 8.71,
-   "upside": -0.7
+   "upside": -2.4
   },
   {
    "rank": 314,
    "ticker": "RJF",
-   "mcap": 296.02,
+   "mcap": 294.76,
    "sbuy": 6,
    "buy": 6,
    "hold": 20,
@@ -4711,14 +4711,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 154.88,
+   "price": 154.22,
    "tp": 180.07,
-   "upside": 16.3
+   "upside": 16.8
   },
   {
    "rank": 315,
    "ticker": "CF",
-   "mcap": 161.97,
+   "mcap": 163.2,
    "sbuy": 6,
    "buy": 6,
    "hold": 26,
@@ -4726,14 +4726,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 110.72,
+   "price": 111.56,
    "tp": 130.59,
-   "upside": 17.9
+   "upside": 17.1
   },
   {
    "rank": 316,
    "ticker": "CBOE",
-   "mcap": 389.54,
+   "mcap": 391.76,
    "sbuy": 6,
    "buy": 4,
    "hold": 22,
@@ -4741,14 +4741,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 373.37,
+   "price": 375.5,
    "tp": 374.6,
-   "upside": 0.3
+   "upside": -0.2
   },
   {
    "rank": 317,
    "ticker": "SNA",
-   "mcap": 181.73,
+   "mcap": 182.41,
    "sbuy": 6,
    "buy": 4,
    "hold": 10,
@@ -4756,14 +4756,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 352.31,
+   "price": 353.64,
    "tp": 399.11,
-   "upside": 13.3
+   "upside": 12.9
   },
   {
    "rank": 318,
    "ticker": "TXN",
-   "mcap": 2683.65,
+   "mcap": 2697.36,
    "sbuy": 5,
    "buy": 38,
    "hold": 24,
@@ -4771,14 +4771,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 293.69,
+   "price": 295.19,
    "tp": 341.55,
-   "upside": 16.3
+   "upside": 15.7
   },
   {
    "rank": 319,
    "ticker": "WM",
-   "mcap": 960.37,
+   "mcap": 966.17,
    "sbuy": 5,
    "buy": 33,
    "hold": 19,
@@ -4786,14 +4786,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 241.52,
+   "price": 242.98,
    "tp": 261.88,
-   "upside": 8.4
+   "upside": 7.8
   },
   {
    "rank": 320,
    "ticker": "CAT",
-   "mcap": 2694.22,
+   "mcap": 2682.92,
    "sbuy": 5,
    "buy": 30,
    "hold": 21,
@@ -4801,14 +4801,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 588.78,
+   "price": 586.31,
    "tp": 774.76,
-   "upside": 31.6
+   "upside": 32.1
   },
   {
    "rank": 321,
    "ticker": "VMC",
-   "mcap": 367.37,
+   "mcap": 369.8,
    "sbuy": 5,
    "buy": 29,
    "hold": 10,
@@ -4816,14 +4816,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 286.24,
+   "price": 288.13,
    "tp": 320.57,
-   "upside": 12.0
+   "upside": 11.3
   },
   {
    "rank": 322,
    "ticker": "SBUX",
-   "mcap": 1216.03,
+   "mcap": 1230.05,
    "sbuy": 5,
    "buy": 26,
    "hold": 36,
@@ -4831,14 +4831,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 106.66,
+   "price": 107.89,
    "tp": 111.48,
-   "upside": 4.5
+   "upside": 3.3
   },
   {
    "rank": 323,
    "ticker": "NRG",
-   "mcap": 229.87,
+   "mcap": 226.23,
    "sbuy": 5,
    "buy": 24,
    "hold": 5,
@@ -4846,14 +4846,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 109.45,
+   "price": 107.72,
    "tp": 153.06,
-   "upside": 39.8
+   "upside": 42.1
   },
   {
    "rank": 324,
    "ticker": "HBAN",
-   "mcap": 273.89,
+   "mcap": 271.67,
    "sbuy": 5,
    "buy": 23,
    "hold": 15,
@@ -4861,14 +4861,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 13.59,
+   "price": 13.48,
    "tp": 18.08,
-   "upside": 33.0
+   "upside": 34.1
   },
   {
    "rank": 325,
    "ticker": "DD",
-   "mcap": 201.28,
+   "mcap": 203.41,
    "sbuy": 5,
    "buy": 22,
    "hold": 9,
@@ -4876,14 +4876,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 151.87,
+   "price": 153.48,
    "tp": 176.0,
-   "upside": 15.9
+   "upside": 14.7
   },
   {
    "rank": 326,
    "ticker": "TSCO",
-   "mcap": 189.43,
+   "mcap": 191.77,
    "sbuy": 5,
    "buy": 22,
    "hold": 35,
@@ -4891,14 +4891,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 36.53,
+   "price": 36.98,
    "tp": 37.39,
-   "upside": 2.4
+   "upside": 1.1
   },
   {
    "rank": 327,
    "ticker": "VMRK",
-   "mcap": 532.44,
+   "mcap": 530.5,
    "sbuy": 5,
    "buy": 17,
    "hold": 27,
@@ -4906,14 +4906,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 68.72,
+   "price": 68.47,
    "tp": 72.56,
-   "upside": 5.6
+   "upside": 6.0
   },
   {
    "rank": 328,
    "ticker": "DTE",
-   "mcap": 286.83,
+   "mcap": 286.06,
    "sbuy": 5,
    "buy": 15,
    "hold": 15,
@@ -4921,14 +4921,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 137.79,
+   "price": 137.42,
    "tp": 153.7,
-   "upside": 11.5
+   "upside": 11.8
   },
   {
    "rank": 329,
    "ticker": "CB",
-   "mcap": 1386.87,
+   "mcap": 1389.97,
    "sbuy": 5,
    "buy": 13,
    "hold": 26,
@@ -4936,794 +4936,794 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 362.98,
+   "price": 363.79,
    "tp": 378.04,
-   "upside": 4.1
+   "upside": 3.9
   },
   {
    "rank": 330,
    "ticker": "PCG",
-   "mcap": 330.58,
+   "mcap": 329.92,
    "sbuy": 5,
    "buy": 13,
    "hold": 16,
    "sell": 0,
    "ssell": 0,
-   "change": 51,
+   "change": 0,
    "new": false,
-   "price": 15.01,
+   "price": 14.98,
    "tp": 18.16,
-   "upside": 21.0
+   "upside": 21.2
   },
   {
    "rank": 331,
    "ticker": "FTNT",
-   "mcap": 1485.14,
+   "mcap": 1489.92,
    "sbuy": 5,
    "buy": 12,
    "hold": 60,
    "sell": 8,
    "ssell": 3,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 202.14,
+   "price": 202.79,
    "tp": 154.52,
-   "upside": -23.6
+   "upside": -23.8
   },
   {
    "rank": 332,
    "ticker": "BRO",
-   "mcap": 246.12,
+   "mcap": 246.55,
    "sbuy": 5,
    "buy": 10,
    "hold": 25,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 74.2,
+   "price": 74.33,
    "tp": 76.53,
-   "upside": 3.1
+   "upside": 3.0
   },
   {
    "rank": 333,
    "ticker": "OTIS",
-   "mcap": 271.6,
+   "mcap": 271.68,
    "sbuy": 5,
    "buy": 9,
    "hold": 14,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 71.34,
+   "price": 71.36,
    "tp": 86.92,
    "upside": 21.8
   },
   {
    "rank": 334,
    "ticker": "CMS",
-   "mcap": 222.52,
+   "mcap": 222.64,
    "sbuy": 5,
    "buy": 8,
    "hold": 19,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 70.95,
+   "price": 70.99,
    "tp": 74.96,
-   "upside": 5.7
+   "upside": 5.6
   },
   {
    "rank": 335,
    "ticker": "PEP",
-   "mcap": 1934.14,
+   "mcap": 1926.1,
    "sbuy": 5,
    "buy": 6,
    "hold": 36,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 141.93,
+   "price": 141.34,
    "tp": 141.55,
-   "upside": -0.3
+   "upside": 0.1
   },
   {
    "rank": 336,
    "ticker": "FFIV",
-   "mcap": 255.71,
+   "mcap": 254.93,
    "sbuy": 5,
    "buy": 2,
    "hold": 17,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 450.1,
+   "price": 448.74,
    "tp": 439.67,
-   "upside": -2.3
+   "upside": -2.0
   },
   {
    "rank": 337,
    "ticker": "PH",
-   "mcap": 1205.11,
+   "mcap": 1208.22,
    "sbuy": 4,
    "buy": 33,
    "hold": 11,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 955.7,
+   "price": 958.17,
    "tp": 1139.89,
-   "upside": 19.3
+   "upside": 19.0
   },
   {
    "rank": 338,
    "ticker": "GPN",
-   "mcap": 239.05,
+   "mcap": 238.09,
    "sbuy": 4,
    "buy": 32,
    "hold": 36,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 90.33,
+   "price": 89.97,
    "tp": 109.5,
-   "upside": 21.2
+   "upside": 21.7
   },
   {
    "rank": 339,
    "ticker": "ROST",
-   "mcap": 616.17,
+   "mcap": 625.81,
    "sbuy": 4,
    "buy": 28,
    "hold": 9,
    "sell": 0,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 193.74,
+   "price": 196.77,
    "tp": 264.0,
-   "upside": 36.3
+   "upside": 34.2
   },
   {
    "rank": 340,
    "ticker": "SN",
-   "mcap": 346.54,
+   "mcap": 350.21,
    "sbuy": 4,
    "buy": 26,
    "hold": 0,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 245.93,
+   "price": 248.53,
    "tp": 261.23,
-   "upside": 6.2
+   "upside": 5.1
   },
   {
    "rank": 341,
    "ticker": "MSTR",
-   "mcap": 287.08,
+   "mcap": 277.06,
    "sbuy": 4,
    "buy": 26,
    "hold": 1,
    "sell": 1,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 65.9,
+   "price": 63.6,
    "tp": 204.67,
-   "upside": 210.6
+   "upside": 221.8
   },
   {
    "rank": 342,
    "ticker": "ON",
-   "mcap": 268.57,
+   "mcap": 269.35,
    "sbuy": 4,
    "buy": 26,
    "hold": 27,
    "sell": 1,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 68.99,
+   "price": 69.19,
    "tp": 93.48,
-   "upside": 35.5
+   "upside": 35.1
   },
   {
    "rank": 343,
    "ticker": "AME",
-   "mcap": 553.69,
+   "mcap": 555.71,
    "sbuy": 4,
    "buy": 25,
    "hold": 13,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 241.45,
+   "price": 242.33,
    "tp": 284.4,
-   "upside": 17.8
+   "upside": 17.4
   },
   {
    "rank": 344,
    "ticker": "INTC",
-   "mcap": 3033.27,
+   "mcap": 3106.09,
    "sbuy": 4,
    "buy": 24,
    "hold": 67,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 57.07,
+   "price": 58.44,
    "tp": 86.81,
-   "upside": 52.1
+   "upside": 48.5
   },
   {
    "rank": 345,
    "ticker": "NEE",
-   "mcap": 1760.69,
+   "mcap": 1764.67,
    "sbuy": 4,
    "buy": 24,
    "hold": 14,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 83.95,
+   "price": 84.14,
    "tp": 95.05,
-   "upside": 13.2
+   "upside": 13.0
   },
   {
    "rank": 346,
    "ticker": "TER",
-   "mcap": 344.02,
+   "mcap": 356.06,
    "sbuy": 4,
    "buy": 24,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 220.35,
+   "price": 228.06,
    "tp": 376.81,
-   "upside": 71.0
+   "upside": 65.2
   },
   {
    "rank": 347,
    "ticker": "WTW",
-   "mcap": 328.0,
+   "mcap": 328.55,
    "sbuy": 4,
    "buy": 24,
    "hold": 14,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 355.69,
+   "price": 356.28,
    "tp": 387.79,
-   "upside": 9.0
+   "upside": 8.8
   },
   {
    "rank": 348,
    "ticker": "ALB",
-   "mcap": 97.61,
+   "mcap": 97.49,
    "sbuy": 4,
    "buy": 24,
    "hold": 16,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 82.71,
+   "price": 82.61,
    "tp": 123.84,
-   "upside": 49.7
+   "upside": 49.9
   },
   {
    "rank": 349,
    "ticker": "LH",
-   "mcap": 309.59,
+   "mcap": 310.68,
    "sbuy": 4,
    "buy": 23,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 381.27,
+   "price": 382.61,
    "tp": 401.0,
-   "upside": 5.2
+   "upside": 4.8
   },
   {
    "rank": 350,
    "ticker": "KMI",
-   "mcap": 758.76,
+   "mcap": 752.08,
    "sbuy": 4,
    "buy": 22,
    "hold": 24,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 34.06,
+   "price": 33.76,
    "tp": 37.45,
-   "upside": 10.0
+   "upside": 10.9
   },
   {
    "rank": 351,
    "ticker": "TGT",
-   "mcap": 715.11,
+   "mcap": 734.21,
    "sbuy": 4,
    "buy": 22,
    "hold": 42,
    "sell": 2,
    "ssell": 8,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 157.95,
+   "price": 162.17,
    "tp": 172.11,
-   "upside": 9.0
+   "upside": 6.1
   },
   {
    "rank": 352,
    "ticker": "INCY",
-   "mcap": 234.29,
+   "mcap": 232.49,
    "sbuy": 4,
    "buy": 22,
    "hold": 30,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 114.94,
+   "price": 114.06,
    "tp": 135.16,
-   "upside": 17.6
+   "upside": 18.5
   },
   {
    "rank": 353,
    "ticker": "PPG",
-   "mcap": 258.41,
+   "mcap": 258.98,
    "sbuy": 4,
    "buy": 21,
    "hold": 25,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 116.98,
+   "price": 117.24,
    "tp": 131.32,
-   "upside": 12.3
+   "upside": 12.0
   },
   {
    "rank": 354,
    "ticker": "IBKR",
-   "mcap": 375.49,
+   "mcap": 370.73,
    "sbuy": 4,
    "buy": 20,
    "hold": 10,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 82.87,
+   "price": 81.82,
    "tp": 101.22,
-   "upside": 22.1
+   "upside": 23.7
   },
   {
    "rank": 355,
    "ticker": "WSM",
-   "mcap": 207.3,
+   "mcap": 205.32,
    "sbuy": 4,
    "buy": 20,
    "hold": 23,
    "sell": 0,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 177.08,
+   "price": 175.39,
    "tp": 242.33,
-   "upside": 36.8
+   "upside": 38.2
   },
   {
    "rank": 356,
    "ticker": "TRMB",
-   "mcap": 133.63,
+   "mcap": 132.43,
    "sbuy": 4,
    "buy": 20,
    "hold": 2,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 58.29,
+   "price": 57.77,
    "tp": 74.64,
-   "upside": 28.0
+   "upside": 29.2
   },
   {
    "rank": 357,
    "ticker": "ACN",
-   "mcap": 1331.51,
+   "mcap": 1341.3,
    "sbuy": 4,
    "buy": 19,
    "hold": 32,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 225.76,
+   "price": 227.42,
    "tp": 244.76,
-   "upside": 8.4
+   "upside": 7.6
   },
   {
    "rank": 358,
    "ticker": "FIX",
-   "mcap": 416.8,
+   "mcap": 414.94,
    "sbuy": 4,
    "buy": 19,
    "hold": 5,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 1191.33,
+   "price": 1186.03,
    "tp": 1654.62,
-   "upside": 38.9
+   "upside": 39.5
   },
   {
    "rank": 359,
    "ticker": "HAS",
-   "mcap": 150.39,
+   "mcap": 151.51,
    "sbuy": 4,
    "buy": 19,
    "hold": 5,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 107.53,
+   "price": 108.33,
    "tp": 128.33,
-   "upside": 19.3
+   "upside": 18.5
   },
   {
    "rank": 360,
    "ticker": "MS",
-   "mcap": 2636.23,
+   "mcap": 2625.13,
    "sbuy": 4,
    "buy": 18,
    "hold": 29,
    "sell": 1,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 168.66,
+   "price": 167.95,
    "tp": 208.91,
-   "upside": 23.9
+   "upside": 24.4
   },
   {
    "rank": 361,
    "ticker": "ROIV",
-   "mcap": 316.05,
+   "mcap": 317.72,
    "sbuy": 4,
    "buy": 18,
    "hold": 4,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 43.62,
+   "price": 43.85,
    "tp": 52.55,
-   "upside": 20.5
+   "upside": 19.8
   },
   {
    "rank": 362,
    "ticker": "ZBH",
-   "mcap": 201.8,
+   "mcap": 200.67,
    "sbuy": 4,
    "buy": 18,
    "hold": 32,
    "sell": 1,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 106.63,
+   "price": 106.03,
    "tp": 118.04,
-   "upside": 10.7
+   "upside": 11.3
   },
   {
    "rank": 363,
    "ticker": "EVRG",
-   "mcap": 198.43,
+   "mcap": 198.15,
    "sbuy": 4,
    "buy": 18,
    "hold": 9,
    "sell": 0,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 84.62,
+   "price": 84.5,
    "tp": 92.68,
-   "upside": 9.5
+   "upside": 9.7
   },
   {
    "rank": 364,
    "ticker": "MGM",
-   "mcap": 84.15,
+   "mcap": 84.33,
    "sbuy": 4,
    "buy": 18,
    "hold": 20,
    "sell": 4,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 33.26,
+   "price": 33.33,
    "tp": 36.95,
-   "upside": 11.1
+   "upside": 10.9
   },
   {
    "rank": 365,
    "ticker": "PFE",
-   "mcap": 1522.43,
+   "mcap": 1523.0,
    "sbuy": 4,
    "buy": 17,
    "hold": 31,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 26.71,
+   "price": 26.72,
    "tp": 29.68,
    "upside": 11.1
   },
   {
    "rank": 366,
    "ticker": "ALL",
-   "mcap": 653.93,
+   "mcap": 652.62,
    "sbuy": 4,
    "buy": 17,
    "hold": 21,
    "sell": 4,
    "ssell": 4,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 264.27,
+   "price": 263.74,
    "tp": 278.73,
-   "upside": 5.5
+   "upside": 5.7
   },
   {
    "rank": 367,
    "ticker": "VLTO",
-   "mcap": 286.06,
+   "mcap": 286.62,
    "sbuy": 4,
    "buy": 17,
    "hold": 13,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 117.65,
+   "price": 117.88,
    "tp": 126.53,
-   "upside": 7.5
+   "upside": 7.3
   },
   {
    "rank": 368,
    "ticker": "PHM",
-   "mcap": 209.73,
+   "mcap": 209.51,
    "sbuy": 4,
    "buy": 17,
    "hold": 13,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 113.93,
+   "price": 113.81,
    "tp": 135.0,
-   "upside": 18.5
+   "upside": 18.6
   },
   {
    "rank": 369,
    "ticker": "VZ",
-   "mcap": 2125.76,
+   "mcap": 2127.42,
    "sbuy": 4,
    "buy": 16,
    "hold": 25,
    "sell": 1,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 51.29,
+   "price": 51.33,
    "tp": 50.32,
-   "upside": -1.9
+   "upside": -2.0
   },
   {
    "rank": 370,
    "ticker": "QCOM",
-   "mcap": 1764.0,
+   "mcap": 1759.19,
    "sbuy": 4,
    "buy": 16,
    "hold": 48,
    "sell": 2,
    "ssell": 4,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 164.86,
+   "price": 164.41,
    "tp": 188.86,
-   "upside": 14.6
+   "upside": 14.9
   },
   {
    "rank": 371,
    "ticker": "CMCSA",
-   "mcap": 971.56,
+   "mcap": 977.59,
    "sbuy": 4,
    "buy": 16,
    "hold": 26,
    "sell": 5,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 27.36,
+   "price": 27.53,
    "tp": 29.45,
-   "upside": 7.6
+   "upside": 7.0
   },
   {
    "rank": 372,
    "ticker": "CTAS",
-   "mcap": 906.92,
+   "mcap": 911.61,
    "sbuy": 4,
    "buy": 16,
    "hold": 17,
    "sell": 2,
    "ssell": 1,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 228.32,
+   "price": 229.5,
    "tp": 234.81,
-   "upside": 2.8
+   "upside": 2.3
   },
   {
    "rank": 373,
    "ticker": "NKE",
-   "mcap": 494.46,
+   "mcap": 500.4,
    "sbuy": 4,
    "buy": 16,
    "hold": 49,
    "sell": 13,
    "ssell": 6,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 33.29,
+   "price": 33.69,
    "tp": 35.41,
-   "upside": 6.4
+   "upside": 5.1
   },
   {
    "rank": 374,
    "ticker": "BALL",
-   "mcap": 168.62,
+   "mcap": 169.97,
    "sbuy": 4,
    "buy": 16,
    "hold": 8,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 64.78,
+   "price": 65.3,
    "tp": 74.08,
-   "upside": 14.4
+   "upside": 13.4
   },
   {
    "rank": 375,
    "ticker": "APA",
-   "mcap": 140.72,
+   "mcap": 142.36,
    "sbuy": 4,
    "buy": 16,
    "hold": 31,
    "sell": 6,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 41.91,
+   "price": 42.4,
    "tp": 49.67,
-   "upside": 18.5
+   "upside": 17.1
   },
   {
    "rank": 376,
    "ticker": "WY",
-   "mcap": 139.46,
+   "mcap": 140.4,
    "sbuy": 4,
    "buy": 16,
    "hold": 4,
    "sell": 0,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 19.36,
+   "price": 19.49,
    "tp": 26.64,
-   "upside": 37.6
+   "upside": 36.7
   },
   {
    "rank": 377,
    "ticker": "STT",
-   "mcap": 432.11,
+   "mcap": 431.92,
    "sbuy": 4,
    "buy": 15,
    "hold": 13,
    "sell": 0,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 158.82,
+   "price": 158.75,
    "tp": 190.47,
-   "upside": 19.9
+   "upside": 20.0
   },
   {
    "rank": 378,
    "ticker": "RMD",
-   "mcap": 342.09,
+   "mcap": 339.32,
    "sbuy": 4,
    "buy": 15,
    "hold": 19,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 243.21,
+   "price": 241.24,
    "tp": 264.81,
-   "upside": 8.9
+   "upside": 9.8
   },
   {
    "rank": 379,
    "ticker": "ACGL",
-   "mcap": 336.33,
+   "mcap": 337.6,
    "sbuy": 4,
    "buy": 15,
    "hold": 20,
    "sell": 2,
    "ssell": 0,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 103.32,
+   "price": 103.71,
    "tp": 114.63,
-   "upside": 10.9
+   "upside": 10.5
   },
   {
    "rank": 380,
    "ticker": "CHD",
-   "mcap": 261.41,
+   "mcap": 255.93,
    "sbuy": 4,
    "buy": 15,
    "hold": 17,
    "sell": 2,
    "ssell": 2,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 110.75,
+   "price": 108.43,
    "tp": 112.67,
-   "upside": 1.7
+   "upside": 3.9
   },
   {
    "rank": 381,
    "ticker": "MRSH",
-   "mcap": 1018.98,
+   "mcap": 1021.12,
    "sbuy": 4,
    "buy": 14,
    "hold": 24,
    "sell": 0,
    "ssell": 4,
-   "change": -1,
+   "change": 0,
    "new": false,
-   "price": 214.29,
+   "price": 214.74,
    "tp": 217.1,
-   "upside": 1.3
+   "upside": 1.1
   },
   {
    "rank": 382,
    "ticker": "STLD",
-   "mcap": 316.8,
+   "mcap": 320.46,
    "sbuy": 4,
    "buy": 14,
    "hold": 8,
@@ -5731,14 +5731,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 222.76,
+   "price": 225.33,
    "tp": 266.82,
-   "upside": 19.8
+   "upside": 18.4
   },
   {
    "rank": 383,
    "ticker": "DGX",
-   "mcap": 298.38,
+   "mcap": 298.61,
    "sbuy": 4,
    "buy": 14,
    "hold": 17,
@@ -5746,14 +5746,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 271.21,
+   "price": 271.42,
    "tp": 268.31,
    "upside": -1.1
   },
   {
    "rank": 384,
    "ticker": "JBL",
-   "mcap": 308.89,
+   "mcap": 305.77,
    "sbuy": 4,
    "buy": 13,
    "hold": 3,
@@ -5761,14 +5761,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 300.94,
+   "price": 297.9,
    "tp": 401.22,
-   "upside": 33.3
+   "upside": 34.7
   },
   {
    "rank": 385,
    "ticker": "ECHO",
-   "mcap": 299.39,
+   "mcap": 290.75,
    "sbuy": 4,
    "buy": 13,
    "hold": 2,
@@ -5776,14 +5776,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 102.89,
+   "price": 99.92,
    "tp": 141.18,
-   "upside": 37.2
+   "upside": 41.3
   },
   {
    "rank": 386,
    "ticker": "AVY",
-   "mcap": 132.93,
+   "mcap": 132.7,
    "sbuy": 4,
    "buy": 13,
    "hold": 5,
@@ -5791,14 +5791,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 176.04,
+   "price": 175.74,
    "tp": 202.8,
-   "upside": 15.2
+   "upside": 15.4
   },
   {
    "rank": 387,
    "ticker": "TFC",
-   "mcap": 513.55,
+   "mcap": 512.83,
    "sbuy": 4,
    "buy": 12,
    "hold": 21,
@@ -5806,14 +5806,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 42.85,
+   "price": 42.79,
    "tp": 52.23,
-   "upside": 21.9
+   "upside": 22.1
   },
   {
    "rank": 388,
    "ticker": "VTRS",
-   "mcap": 224.48,
+   "mcap": 222.18,
    "sbuy": 4,
    "buy": 12,
    "hold": 8,
@@ -5821,14 +5821,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 19.58,
+   "price": 19.38,
    "tp": 22.27,
-   "upside": 13.7
+   "upside": 14.9
   },
   {
    "rank": 389,
    "ticker": "SYY",
-   "mcap": 386.83,
+   "mcap": 391.01,
    "sbuy": 4,
    "buy": 11,
    "hold": 12,
@@ -5836,14 +5836,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 78.58,
+   "price": 79.43,
    "tp": 91.54,
-   "upside": 16.5
+   "upside": 15.2
   },
   {
    "rank": 390,
    "ticker": "LNT",
-   "mcap": 184.95,
+   "mcap": 184.72,
    "sbuy": 4,
    "buy": 11,
    "hold": 13,
@@ -5851,14 +5851,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 71.31,
+   "price": 71.22,
    "tp": 77.23,
-   "upside": 8.3
+   "upside": 8.4
   },
   {
    "rank": 391,
    "ticker": "CDW",
-   "mcap": 234.72,
+   "mcap": 235.49,
    "sbuy": 4,
    "buy": 10,
    "hold": 6,
@@ -5866,14 +5866,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 188.06,
+   "price": 188.68,
    "tp": 187.22,
-   "upside": -0.4
+   "upside": -0.8
   },
   {
    "rank": 392,
    "ticker": "RF",
-   "mcap": 208.39,
+   "mcap": 208.48,
    "sbuy": 4,
    "buy": 10,
    "hold": 26,
@@ -5881,14 +5881,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 24.55,
+   "price": 24.56,
    "tp": 30.59,
    "upside": 24.6
   },
   {
    "rank": 393,
    "ticker": "FIS",
-   "mcap": 128.92,
+   "mcap": 129.69,
    "sbuy": 4,
    "buy": 10,
    "hold": 45,
@@ -5896,14 +5896,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 25.01,
+   "price": 25.16,
    "tp": 33.65,
-   "upside": 34.5
+   "upside": 33.7
   },
   {
    "rank": 394,
    "ticker": "IVZ",
-   "mcap": 124.39,
+   "mcap": 123.51,
    "sbuy": 4,
    "buy": 10,
    "hold": 18,
@@ -5911,14 +5911,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 28.3,
+   "price": 28.1,
    "tp": 35.07,
-   "upside": 23.9
+   "upside": 24.8
   },
   {
    "rank": 395,
    "ticker": "GDDY",
-   "mcap": 119.68,
+   "mcap": 118.78,
    "sbuy": 4,
    "buy": 10,
    "hold": 20,
@@ -5926,14 +5926,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 105.16,
+   "price": 104.37,
    "tp": 117.44,
-   "upside": 11.7
+   "upside": 12.5
   },
   {
    "rank": 396,
    "ticker": "PSA",
-   "mcap": 611.31,
+   "mcap": 608.42,
    "sbuy": 4,
    "buy": 8,
    "hold": 32,
@@ -5941,14 +5941,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 327.18,
+   "price": 325.63,
    "tp": 349.67,
-   "upside": 6.9
+   "upside": 7.4
   },
   {
    "rank": 397,
    "ticker": "LDOS",
-   "mcap": 170.34,
+   "mcap": 168.96,
    "sbuy": 4,
    "buy": 8,
    "hold": 23,
@@ -5956,14 +5956,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 139.63,
+   "price": 138.5,
    "tp": 154.75,
-   "upside": 10.8
+   "upside": 11.7
   },
   {
    "rank": 398,
    "ticker": "HONA",
-   "mcap": 551.64,
+   "mcap": 552.62,
    "sbuy": 4,
    "buy": 6,
    "hold": 26,
@@ -5971,14 +5971,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 174.0,
+   "price": 174.31,
    "tp": 190.19,
-   "upside": 9.3
+   "upside": 9.1
   },
   {
    "rank": 399,
    "ticker": "TSN",
-   "mcap": 219.87,
+   "mcap": 221.25,
    "sbuy": 4,
    "buy": 6,
    "hold": 15,
@@ -5986,14 +5986,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 63.68,
+   "price": 64.08,
    "tp": 69.18,
-   "upside": 8.6
+   "upside": 8.0
   },
   {
    "rank": 400,
    "ticker": "COO",
-   "mcap": 110.6,
+   "mcap": 109.62,
    "sbuy": 4,
    "buy": 6,
    "hold": 24,
@@ -6001,14 +6001,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 59.07,
+   "price": 58.55,
    "tp": 65.73,
-   "upside": 11.3
+   "upside": 12.3
   },
   {
    "rank": 401,
    "ticker": "SMCI",
-   "mcap": 182.47,
+   "mcap": 176.21,
    "sbuy": 4,
    "buy": 4,
    "hold": 22,
@@ -6016,14 +6016,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 27.68,
+   "price": 26.73,
    "tp": 43.07,
-   "upside": 55.6
+   "upside": 61.1
   },
   {
    "rank": 402,
    "ticker": "GIS",
-   "mcap": 165.44,
+   "mcap": 167.74,
    "sbuy": 4,
    "buy": 3,
    "hold": 24,
@@ -6031,14 +6031,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 30.93,
+   "price": 31.36,
    "tp": 33.72,
-   "upside": 9.0
+   "upside": 7.5
   },
   {
    "rank": 403,
    "ticker": "AFL",
-   "mcap": 575.23,
+   "mcap": 578.15,
    "sbuy": 4,
    "buy": 2,
    "hold": 16,
@@ -6046,14 +6046,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 116.3,
+   "price": 116.89,
    "tp": 120.6,
-   "upside": 3.7
+   "upside": 3.2
   },
   {
    "rank": 404,
    "ticker": "PFG",
-   "mcap": 211.27,
+   "mcap": 211.06,
    "sbuy": 4,
    "buy": 0,
    "hold": 18,
@@ -6061,14 +6061,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 99.48,
+   "price": 99.38,
    "tp": 108.62,
-   "upside": 9.2
+   "upside": 9.3
   },
   {
    "rank": 405,
    "ticker": "AEE",
-   "mcap": 303.88,
+   "mcap": 303.16,
    "sbuy": 3,
    "buy": 20,
    "hold": 15,
@@ -6076,14 +6076,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 109.73,
+   "price": 109.47,
    "tp": 119.98,
-   "upside": 9.3
+   "upside": 9.6
   },
   {
    "rank": 406,
    "ticker": "ODFL",
-   "mcap": 354.8,
+   "mcap": 355.65,
    "sbuy": 3,
    "buy": 19,
    "hold": 26,
@@ -6091,14 +6091,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 172.2,
+   "price": 172.61,
    "tp": 212.19,
-   "upside": 23.2
+   "upside": 22.9
   },
   {
    "rank": 407,
    "ticker": "DUK",
-   "mcap": 1006.92,
+   "mcap": 1006.6,
    "sbuy": 3,
    "buy": 18,
    "hold": 25,
@@ -6106,14 +6106,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 129.14,
+   "price": 129.1,
    "tp": 135.5,
-   "upside": 4.9
+   "upside": 5.0
   },
   {
    "rank": 408,
    "ticker": "UDR",
-   "mcap": 122.67,
+   "mcap": 122.38,
    "sbuy": 3,
    "buy": 16,
    "hold": 21,
@@ -6121,14 +6121,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 38.71,
+   "price": 38.62,
    "tp": 40.4,
-   "upside": 4.4
+   "upside": 4.6
   },
   {
    "rank": 409,
    "ticker": "SOLV",
-   "mcap": 153.35,
+   "mcap": 151.65,
    "sbuy": 3,
    "buy": 15,
    "hold": 11,
@@ -6136,14 +6136,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 90.23,
+   "price": 89.23,
    "tp": 98.86,
-   "upside": 9.6
+   "upside": 10.8
   },
   {
    "rank": 410,
    "ticker": "HUBB",
-   "mcap": 235.02,
+   "mcap": 236.43,
    "sbuy": 3,
    "buy": 14,
    "hold": 13,
@@ -6151,14 +6151,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 444.82,
+   "price": 447.48,
    "tp": 521.54,
-   "upside": 17.2
+   "upside": 16.6
   },
   {
    "rank": 411,
    "ticker": "PNW",
-   "mcap": 120.92,
+   "mcap": 121.2,
    "sbuy": 3,
    "buy": 12,
    "hold": 20,
@@ -6166,14 +6166,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 99.77,
-   "tp": 107.97,
-   "upside": 8.2
+   "price": 100.0,
+   "tp": 108.44,
+   "upside": 8.4
   },
   {
    "rank": 412,
    "ticker": "HSY",
-   "mcap": 351.19,
+   "mcap": 362.27,
    "sbuy": 3,
    "buy": 10,
    "hold": 32,
@@ -6181,14 +6181,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 174.74,
+   "price": 180.25,
    "tp": 181.59,
-   "upside": 3.9
+   "upside": 0.7
   },
   {
    "rank": 413,
    "ticker": "DOW",
-   "mcap": 188.64,
+   "mcap": 192.84,
    "sbuy": 3,
    "buy": 8,
    "hold": 27,
@@ -6196,14 +6196,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 26.06,
+   "price": 26.64,
    "tp": 32.78,
-   "upside": 25.8
+   "upside": 23.0
   },
   {
    "rank": 414,
    "ticker": "D",
-   "mcap": 589.13,
+   "mcap": 590.89,
    "sbuy": 3,
    "buy": 6,
    "hold": 23,
@@ -6211,14 +6211,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 66.98,
+   "price": 67.18,
    "tp": 70.92,
-   "upside": 5.9
+   "upside": 5.6
   },
   {
    "rank": 415,
    "ticker": "AMP",
-   "mcap": 421.02,
+   "mcap": 418.84,
    "sbuy": 3,
    "buy": 6,
    "hold": 15,
@@ -6226,14 +6226,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 484.98,
+   "price": 482.46,
    "tp": 536.18,
-   "upside": 10.6
+   "upside": 11.1
   },
   {
    "rank": 416,
    "ticker": "BAX",
-   "mcap": 136.74,
+   "mcap": 136.06,
    "sbuy": 3,
    "buy": 2,
    "hold": 24,
@@ -6241,14 +6241,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 26.43,
+   "price": 26.3,
    "tp": 27.54,
-   "upside": 4.2
+   "upside": 4.7
   },
   {
    "rank": 417,
    "ticker": "PWR",
-   "mcap": 1006.3,
+   "mcap": 1008.24,
    "sbuy": 2,
    "buy": 50,
    "hold": 10,
@@ -6256,14 +6256,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 667.85,
+   "price": 669.14,
    "tp": 760.95,
-   "upside": 13.9
+   "upside": 13.7
   },
   {
    "rank": 418,
    "ticker": "GLW",
-   "mcap": 922.65,
+   "mcap": 922.3,
    "sbuy": 2,
    "buy": 28,
    "hold": 8,
@@ -6271,14 +6271,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 107.11,
+   "price": 107.07,
    "tp": 169.94,
    "upside": 58.7
   },
   {
    "rank": 419,
    "ticker": "HCA",
-   "mcap": 1076.78,
+   "mcap": 1073.33,
    "sbuy": 2,
    "buy": 26,
    "hold": 18,
@@ -6286,14 +6286,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 515.47,
+   "price": 513.82,
    "tp": 489.14,
-   "upside": -5.1
+   "upside": -4.8
   },
   {
    "rank": 420,
    "ticker": "KR",
-   "mcap": 403.19,
+   "mcap": 405.11,
    "sbuy": 2,
    "buy": 26,
    "hold": 20,
@@ -6301,14 +6301,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 69.17,
+   "price": 69.5,
    "tp": 73.17,
-   "upside": 5.8
+   "upside": 5.3
   },
   {
    "rank": 421,
    "ticker": "DPZ",
-   "mcap": 124.55,
+   "mcap": 125.14,
    "sbuy": 2,
    "buy": 26,
    "hold": 30,
@@ -6316,14 +6316,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 378.61,
+   "price": 380.4,
    "tp": 361.36,
-   "upside": -4.6
+   "upside": -5.0
   },
   {
    "rank": 422,
    "ticker": "MAR",
-   "mcap": 1038.9,
+   "mcap": 1045.78,
    "sbuy": 2,
    "buy": 24,
    "hold": 28,
@@ -6331,14 +6331,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 403.45,
+   "price": 406.12,
    "tp": 428.19,
-   "upside": 6.1
+   "upside": 5.4
   },
   {
    "rank": 423,
    "ticker": "JCI",
-   "mcap": 854.5,
+   "mcap": 852.46,
    "sbuy": 2,
    "buy": 23,
    "hold": 19,
@@ -6346,14 +6346,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 142.37,
+   "price": 142.03,
    "tp": 168.52,
-   "upside": 18.4
+   "upside": 18.7
   },
   {
    "rank": 424,
    "ticker": "CARR",
-   "mcap": 417.1,
+   "mcap": 414.32,
    "sbuy": 2,
    "buy": 23,
    "hold": 26,
@@ -6361,14 +6361,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 50.98,
+   "price": 50.64,
    "tp": 63.87,
-   "upside": 25.3
+   "upside": 26.1
   },
   {
    "rank": 425,
    "ticker": "HST",
-   "mcap": 164.37,
+   "mcap": 165.88,
    "sbuy": 2,
    "buy": 22,
    "hold": 18,
@@ -6376,14 +6376,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 23.99,
+   "price": 24.21,
    "tp": 27.09,
-   "upside": 12.9
+   "upside": 11.9
   },
   {
    "rank": 426,
    "ticker": "GS",
-   "mcap": 2362.83,
+   "mcap": 2357.58,
    "sbuy": 2,
    "buy": 18,
    "hold": 31,
@@ -6391,14 +6391,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 819.19,
+   "price": 817.37,
    "tp": 1010.52,
-   "upside": 23.4
+   "upside": 23.6
   },
   {
    "rank": 427,
    "ticker": "EOG",
-   "mcap": 765.9,
+   "mcap": 769.38,
    "sbuy": 2,
    "buy": 18,
    "hold": 45,
@@ -6406,14 +6406,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 147.72,
+   "price": 148.39,
    "tp": 164.93,
-   "upside": 11.7
+   "upside": 11.1
   },
   {
    "rank": 428,
    "ticker": "IEX",
-   "mcap": 169.98,
+   "mcap": 169.65,
    "sbuy": 2,
    "buy": 18,
    "hold": 11,
@@ -6421,14 +6421,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 231.42,
+   "price": 230.97,
    "tp": 261.87,
-   "upside": 13.2
+   "upside": 13.4
   },
   {
    "rank": 429,
    "ticker": "NCLH",
-   "mcap": 84.74,
+   "mcap": 82.21,
    "sbuy": 2,
    "buy": 18,
    "hold": 30,
@@ -6436,14 +6436,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 18.45,
+   "price": 17.9,
    "tp": 19.71,
-   "upside": 6.8
+   "upside": 10.1
   },
   {
    "rank": 430,
    "ticker": "BDX",
-   "mcap": 576.92,
+   "mcap": 578.66,
    "sbuy": 2,
    "buy": 17,
    "hold": 13,
@@ -6451,14 +6451,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 212.41,
+   "price": 213.05,
    "tp": 228.06,
-   "upside": 7.4
+   "upside": 7.0
   },
   {
    "rank": 431,
    "ticker": "WAB",
-   "mcap": 488.02,
+   "mcap": 486.73,
    "sbuy": 2,
    "buy": 17,
    "hold": 5,
@@ -6466,14 +6466,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 290.83,
+   "price": 290.06,
    "tp": 331.92,
-   "upside": 14.1
+   "upside": 14.4
   },
   {
    "rank": 432,
    "ticker": "CNP",
-   "mcap": 270.72,
+   "mcap": 270.45,
    "sbuy": 2,
    "buy": 17,
    "hold": 23,
@@ -6481,14 +6481,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 40.84,
+   "price": 40.8,
    "tp": 44.29,
-   "upside": 8.4
+   "upside": 8.6
   },
   {
    "rank": 433,
    "ticker": "PNR",
-   "mcap": 106.28,
+   "mcap": 106.3,
    "sbuy": 2,
    "buy": 16,
    "hold": 14,
@@ -6496,14 +6496,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 66.57,
+   "price": 66.58,
    "tp": 75.6,
-   "upside": 13.6
+   "upside": 13.5
   },
   {
    "rank": 434,
    "ticker": "SO",
-   "mcap": 1098.83,
+   "mcap": 1099.41,
    "sbuy": 2,
    "buy": 14,
    "hold": 24,
@@ -6511,14 +6511,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 94.38,
+   "price": 94.43,
    "tp": 98.75,
    "upside": 4.6
   },
   {
    "rank": 435,
    "ticker": "MMM",
-   "mcap": 966.23,
+   "mcap": 978.32,
    "sbuy": 2,
    "buy": 14,
    "hold": 18,
@@ -6526,14 +6526,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 186.99,
+   "price": 189.33,
    "tp": 193.84,
-   "upside": 3.7
+   "upside": 2.4
   },
   {
    "rank": 436,
    "ticker": "AIG",
-   "mcap": 401.43,
+   "mcap": 403.5,
    "sbuy": 2,
    "buy": 14,
    "hold": 28,
@@ -6541,9 +6541,9 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 77.43,
+   "price": 77.83,
    "tp": 88.21,
-   "upside": 13.9
+   "upside": 13.3
   },
   {
    "rank": 437,
@@ -6563,7 +6563,7 @@
   {
    "rank": 438,
    "ticker": "EME",
-   "mcap": 302.14,
+   "mcap": 303.09,
    "sbuy": 2,
    "buy": 14,
    "hold": 10,
@@ -6571,14 +6571,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 690.09,
+   "price": 692.28,
    "tp": 858.8,
-   "upside": 24.4
+   "upside": 24.1
   },
   {
    "rank": 439,
    "ticker": "O",
-   "mcap": 569.93,
+   "mcap": 571.55,
    "sbuy": 2,
    "buy": 12,
    "hold": 34,
@@ -6586,14 +6586,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 59.93,
+   "price": 60.1,
    "tp": 63.87,
-   "upside": 6.6
+   "upside": 6.3
   },
   {
    "rank": 440,
    "ticker": "CCEP",
-   "mcap": 509.85,
+   "mcap": 511.07,
    "sbuy": 2,
    "buy": 12,
    "hold": 9,
@@ -6601,14 +6601,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 116.32,
-   "tp": 118.16,
-   "upside": 1.6
+   "price": 116.6,
+   "tp": 117.89,
+   "upside": 1.1
   },
   {
    "rank": 441,
    "ticker": "NTAP",
-   "mcap": 402.97,
+   "mcap": 392.32,
    "sbuy": 2,
    "buy": 12,
    "hold": 26,
@@ -6616,14 +6616,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 206.18,
+   "price": 200.73,
    "tp": 205.8,
-   "upside": -0.2
+   "upside": 2.5
   },
   {
    "rank": 442,
    "ticker": "WEC",
-   "mcap": 387.75,
+   "mcap": 387.88,
    "sbuy": 2,
    "buy": 12,
    "hold": 24,
@@ -6631,14 +6631,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 117.86,
+   "price": 117.9,
    "tp": 122.28,
-   "upside": 3.8
+   "upside": 3.7
   },
   {
    "rank": 443,
    "ticker": "PKG",
-   "mcap": 207.49,
+   "mcap": 207.36,
    "sbuy": 2,
    "buy": 12,
    "hold": 5,
@@ -6646,14 +6646,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 232.89,
+   "price": 232.74,
    "tp": 277.7,
-   "upside": 19.2
+   "upside": 19.3
   },
   {
    "rank": 444,
    "ticker": "TXT",
-   "mcap": 139.6,
+   "mcap": 139.52,
    "sbuy": 2,
    "buy": 12,
    "hold": 17,
@@ -6661,14 +6661,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 82.41,
+   "price": 82.36,
    "tp": 100.87,
-   "upside": 22.4
+   "upside": 22.5
   },
   {
    "rank": 445,
    "ticker": "UHS",
-   "mcap": 114.18,
+   "mcap": 114.39,
    "sbuy": 2,
    "buy": 12,
    "hold": 24,
@@ -6676,14 +6676,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 198.05,
+   "price": 198.41,
    "tp": 196.18,
-   "upside": -0.9
+   "upside": -1.1
   },
   {
    "rank": 446,
    "ticker": "CPT",
-   "mcap": 101.83,
+   "mcap": 102.04,
    "sbuy": 2,
    "buy": 12,
    "hold": 31,
@@ -6691,14 +6691,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 101.76,
+   "price": 101.97,
    "tp": 108.42,
-   "upside": 6.5
+   "upside": 6.3
   },
   {
    "rank": 447,
    "ticker": "HIG",
-   "mcap": 345.71,
+   "mcap": 347.32,
    "sbuy": 2,
    "buy": 11,
    "hold": 35,
@@ -6706,14 +6706,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 129.28,
+   "price": 129.88,
    "tp": 144.24,
-   "upside": 11.6
+   "upside": 11.1
   },
   {
    "rank": 448,
    "ticker": "TRV",
-   "mcap": 791.05,
+   "mcap": 792.45,
    "sbuy": 2,
    "buy": 10,
    "hold": 33,
@@ -6721,14 +6721,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 385.98,
+   "price": 386.66,
    "tp": 377.58,
-   "upside": -2.2
+   "upside": -2.3
   },
   {
    "rank": 449,
    "ticker": "SPG",
-   "mcap": 721.11,
+   "mcap": 722.62,
    "sbuy": 2,
    "buy": 10,
    "hold": 30,
@@ -6736,14 +6736,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 223.62,
+   "price": 224.09,
    "tp": 243.55,
-   "upside": 8.9
+   "upside": 8.7
   },
   {
    "rank": 450,
    "ticker": "MTD",
-   "mcap": 336.65,
+   "mcap": 335.52,
    "sbuy": 2,
    "buy": 10,
    "hold": 12,
@@ -6751,14 +6751,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 1692.52,
+   "price": 1686.86,
    "tp": 1785.36,
-   "upside": 5.5
+   "upside": 5.8
   },
   {
    "rank": 451,
    "ticker": "STE",
-   "mcap": 245.1,
+   "mcap": 243.92,
    "sbuy": 2,
    "buy": 10,
    "hold": 4,
@@ -6766,14 +6766,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 252.4,
+   "price": 251.19,
    "tp": 281.43,
-   "upside": 11.5
+   "upside": 12.0
   },
   {
    "rank": 452,
    "ticker": "AMCR",
-   "mcap": 191.16,
+   "mcap": 190.47,
    "sbuy": 2,
    "buy": 10,
    "hold": 14,
@@ -6781,14 +6781,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 41.39,
+   "price": 41.24,
    "tp": 49.23,
-   "upside": 18.9
+   "upside": 19.4
   },
   {
    "rank": 453,
    "ticker": "MAA",
-   "mcap": 143.3,
+   "mcap": 142.82,
    "sbuy": 2,
    "buy": 10,
    "hold": 35,
@@ -6796,14 +6796,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 123.54,
+   "price": 123.13,
    "tp": 129.36,
-   "upside": 4.7
+   "upside": 5.1
   },
   {
    "rank": 454,
    "ticker": "HII",
-   "mcap": 126.96,
+   "mcap": 126.04,
    "sbuy": 2,
    "buy": 10,
    "hold": 12,
@@ -6811,14 +6811,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 322.18,
+   "price": 319.86,
    "tp": 359.0,
-   "upside": 11.4
+   "upside": 12.2
   },
   {
    "rank": 455,
    "ticker": "NSC",
-   "mcap": 746.74,
+   "mcap": 751.63,
    "sbuy": 2,
    "buy": 8,
    "hold": 32,
@@ -6826,14 +6826,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 332.45,
+   "price": 334.63,
    "tp": 356.44,
-   "upside": 7.2
+   "upside": 6.5
   },
   {
    "rank": 456,
    "ticker": "CHTR",
-   "mcap": 211.13,
+   "mcap": 212.32,
    "sbuy": 2,
    "buy": 8,
    "hold": 20,
@@ -6841,14 +6841,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 184.47,
+   "price": 185.51,
    "tp": 170.88,
-   "upside": -7.4
+   "upside": -7.9
   },
   {
    "rank": 457,
    "ticker": "MRNA",
-   "mcap": 1015.03,
+   "mcap": 950.13,
    "sbuy": 2,
    "buy": 6,
    "hold": 31,
@@ -6856,14 +6856,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 250.86,
+   "price": 234.82,
    "tp": 169.89,
-   "upside": -32.3
+   "upside": -27.7
   },
   {
    "rank": 458,
    "ticker": "EXPD",
-   "mcap": 261.98,
+   "mcap": 263.01,
    "sbuy": 2,
    "buy": 6,
    "hold": 20,
@@ -6871,14 +6871,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 202.91,
+   "price": 203.71,
    "tp": 206.5,
-   "upside": 1.8
+   "upside": 1.4
   },
   {
    "rank": 459,
    "ticker": "FTV",
-   "mcap": 193.62,
+   "mcap": 193.59,
    "sbuy": 2,
    "buy": 6,
    "hold": 20,
@@ -6886,14 +6886,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 65.05,
+   "price": 65.04,
    "tp": 67.93,
    "upside": 4.4
   },
   {
    "rank": 460,
    "ticker": "EIX",
-   "mcap": 249.5,
+   "mcap": 250.03,
    "sbuy": 2,
    "buy": 4,
    "hold": 18,
@@ -6901,14 +6901,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 64.84,
+   "price": 64.98,
    "tp": 63.82,
-   "upside": -1.6
+   "upside": -1.8
   },
   {
    "rank": 461,
    "ticker": "LII",
-   "mcap": 121.98,
+   "mcap": 121.81,
    "sbuy": 2,
    "buy": 3,
    "hold": 29,
@@ -6916,14 +6916,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 356.58,
+   "price": 356.07,
    "tp": 377.08,
-   "upside": 5.7
+   "upside": 5.9
   },
   {
    "rank": 462,
    "ticker": "KHC",
-   "mcap": 290.87,
+   "mcap": 291.34,
    "sbuy": 2,
    "buy": 2,
    "hold": 27,
@@ -6931,14 +6931,14 @@
    "ssell": 8,
    "change": 0,
    "new": false,
-   "price": 24.57,
+   "price": 24.61,
    "tp": 25.17,
-   "upside": 2.4
+   "upside": 2.3
   },
   {
    "rank": 463,
    "ticker": "CLX",
-   "mcap": 128.22,
+   "mcap": 125.85,
    "sbuy": 2,
    "buy": 1,
    "hold": 29,
@@ -6946,14 +6946,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 105.84,
+   "price": 103.88,
    "tp": 107.5,
-   "upside": 1.6
+   "upside": 3.5
   },
   {
    "rank": 464,
    "ticker": "HRL",
-   "mcap": 103.09,
+   "mcap": 104.19,
    "sbuy": 2,
    "buy": 1,
    "hold": 16,
@@ -6961,14 +6961,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 18.73,
+   "price": 18.93,
    "tp": 21.19,
-   "upside": 13.1
+   "upside": 11.9
   },
   {
    "rank": 465,
    "ticker": "FER",
-   "mcap": 449.15,
+   "mcap": 448.43,
    "sbuy": 2,
    "buy": 0,
    "hold": 4,
@@ -6976,14 +6976,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 62.63,
-   "tp": 67.34,
+   "price": 62.53,
+   "tp": 67.19,
    "upside": 7.5
   },
   {
    "rank": 466,
    "ticker": "TEL",
-   "mcap": 631.76,
+   "mcap": 634.37,
    "sbuy": 1,
    "buy": 24,
    "hold": 13,
@@ -6991,14 +6991,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 220.36,
+   "price": 221.27,
    "tp": 253.95,
-   "upside": 15.2
+   "upside": 14.8
   },
   {
    "rank": 467,
    "ticker": "IR",
-   "mcap": 327.99,
+   "mcap": 327.61,
    "sbuy": 1,
    "buy": 17,
    "hold": 11,
@@ -7006,14 +7006,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 85.41,
+   "price": 85.31,
    "tp": 97.07,
-   "upside": 13.7
+   "upside": 13.8
   },
   {
    "rank": 468,
    "ticker": "PEG",
-   "mcap": 376.78,
+   "mcap": 376.38,
    "sbuy": 1,
    "buy": 14,
    "hold": 29,
@@ -7021,14 +7021,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 75.58,
+   "price": 75.5,
    "tp": 81.45,
-   "upside": 7.8
+   "upside": 7.9
   },
   {
    "rank": 469,
    "ticker": "NDSN",
-   "mcap": 180.97,
+   "mcap": 179.38,
    "sbuy": 1,
    "buy": 8,
    "hold": 5,
@@ -7036,14 +7036,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 326.45,
+   "price": 323.58,
    "tp": 355.88,
-   "upside": 9.0
+   "upside": 10.0
   },
   {
    "rank": 470,
    "ticker": "GPC",
-   "mcap": 164.76,
+   "mcap": 163.63,
    "sbuy": 1,
    "buy": 8,
    "hold": 15,
@@ -7051,14 +7051,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 119.51,
+   "price": 118.69,
    "tp": 138.1,
-   "upside": 15.6
+   "upside": 16.4
   },
   {
    "rank": 471,
    "ticker": "AOS",
-   "mcap": 82.8,
+   "mcap": 82.83,
    "sbuy": 1,
    "buy": 4,
    "hold": 17,
@@ -7066,14 +7066,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 61.64,
+   "price": 61.66,
    "tp": 66.7,
    "upside": 8.2
   },
   {
    "rank": 472,
    "ticker": "LEN",
-   "mcap": 150.26,
+   "mcap": 152.16,
    "sbuy": 1,
    "buy": 3,
    "hold": 18,
@@ -7081,14 +7081,14 @@
    "ssell": 10,
    "change": 0,
    "new": false,
-   "price": 63.16,
+   "price": 63.96,
    "tp": 63.27,
-   "upside": 0.2
+   "upside": -1.1
   },
   {
    "rank": 473,
    "ticker": "BF-B",
-   "mcap": 127.33,
+   "mcap": 126.23,
    "sbuy": 1,
    "buy": 2,
    "hold": 24,
@@ -7096,14 +7096,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 27.75,
+   "price": 27.51,
    "tp": 28.96,
-   "upside": 4.4
+   "upside": 5.3
   },
   {
    "rank": 474,
    "ticker": "EXPE",
-   "mcap": 279.69,
+   "mcap": 276.69,
    "sbuy": 0,
    "buy": 30,
    "hold": 42,
@@ -7111,14 +7111,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 235.88,
+   "price": 233.35,
    "tp": 325.54,
-   "upside": 38.0
+   "upside": 39.5
   },
   {
    "rank": 475,
    "ticker": "UPS",
-   "mcap": 980.3,
+   "mcap": 982.51,
    "sbuy": 0,
    "buy": 28,
    "hold": 23,
@@ -7126,14 +7126,14 @@
    "ssell": 5,
    "change": 0,
    "new": false,
-   "price": 115.13,
+   "price": 115.39,
    "tp": 115.92,
-   "upside": 0.7
+   "upside": 0.5
   },
   {
    "rank": 476,
    "ticker": "DOV",
-   "mcap": 260.95,
+   "mcap": 262.26,
    "sbuy": 0,
    "buy": 27,
    "hold": 11,
@@ -7141,14 +7141,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 196.19,
+   "price": 197.18,
    "tp": 233.4,
-   "upside": 19.0
+   "upside": 18.4
   },
   {
    "rank": 477,
    "ticker": "ROP",
-   "mcap": 447.77,
+   "mcap": 450.37,
    "sbuy": 0,
    "buy": 14,
    "hold": 22,
@@ -7156,14 +7156,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 452.13,
+   "price": 454.75,
    "tp": 471.82,
-   "upside": 4.4
+   "upside": 3.8
   },
   {
    "rank": 478,
    "ticker": "ADP",
-   "mcap": 1253.72,
+   "mcap": 1260.27,
    "sbuy": 0,
    "buy": 12,
    "hold": 23,
@@ -7171,14 +7171,14 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 317.59,
+   "price": 319.25,
    "tp": 314.06,
-   "upside": -1.1
+   "upside": -1.6
   },
   {
    "rank": 479,
    "ticker": "RVTY",
-   "mcap": 177.0,
+   "mcap": 176.48,
    "sbuy": 0,
    "buy": 12,
    "hold": 23,
@@ -7186,14 +7186,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 158.55,
+   "price": 158.08,
    "tp": 168.44,
-   "upside": 6.2
+   "upside": 6.6
   },
   {
    "rank": 480,
    "ticker": "ALLE",
-   "mcap": 154.11,
+   "mcap": 153.6,
    "sbuy": 0,
    "buy": 11,
    "hold": 11,
@@ -7201,14 +7201,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 182.76,
+   "price": 182.16,
    "tp": 200.18,
-   "upside": 9.5
+   "upside": 9.9
   },
   {
    "rank": 481,
    "ticker": "MAS",
-   "mcap": 149.63,
+   "mcap": 148.62,
    "sbuy": 0,
    "buy": 11,
    "hold": 31,
@@ -7216,14 +7216,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 77.62,
+   "price": 77.1,
    "tp": 83.0,
-   "upside": 6.9
+   "upside": 7.7
   },
   {
    "rank": 482,
    "ticker": "GEN",
-   "mcap": 194.71,
+   "mcap": 193.17,
    "sbuy": 0,
    "buy": 10,
    "hold": 11,
@@ -7231,14 +7231,14 @@
    "ssell": 1,
    "change": 0,
    "new": false,
-   "price": 32.82,
-   "tp": 33.08,
-   "upside": 0.8
+   "price": 32.56,
+   "tp": 33.81,
+   "upside": 3.8
   },
   {
    "rank": 483,
    "ticker": "FAST",
-   "mcap": 601.53,
+   "mcap": 602.56,
    "sbuy": 0,
    "buy": 9,
    "hold": 17,
@@ -7246,14 +7246,14 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 52.43,
+   "price": 52.52,
    "tp": 51.38,
-   "upside": -2.0
+   "upside": -2.2
   },
   {
    "rank": 484,
    "ticker": "EXC",
-   "mcap": 455.87,
+   "mcap": 457.01,
    "sbuy": 0,
    "buy": 8,
    "hold": 33,
@@ -7261,14 +7261,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 44.05,
+   "price": 44.16,
    "tp": 47.82,
-   "upside": 8.6
+   "upside": 8.3
   },
   {
    "rank": 485,
    "ticker": "DHI",
-   "mcap": 351.48,
+   "mcap": 350.73,
    "sbuy": 0,
    "buy": 8,
    "hold": 27,
@@ -7276,14 +7276,14 @@
    "ssell": 5,
    "change": 0,
    "new": false,
-   "price": 131.49,
+   "price": 131.21,
    "tp": 146.71,
-   "upside": 11.6
+   "upside": 11.8
   },
   {
    "rank": 486,
    "ticker": "ES",
-   "mcap": 264.84,
+   "mcap": 265.22,
    "sbuy": 0,
    "buy": 8,
    "hold": 22,
@@ -7291,14 +7291,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 70.31,
+   "price": 70.41,
    "tp": 73.2,
-   "upside": 4.1
+   "upside": 4.0
   },
   {
    "rank": 487,
    "ticker": "BBY",
-   "mcap": 193.33,
+   "mcap": 198.2,
    "sbuy": 0,
    "buy": 8,
    "hold": 40,
@@ -7306,14 +7306,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 92.65,
+   "price": 94.98,
    "tp": 99.95,
-   "upside": 7.9
+   "upside": 5.2
   },
   {
    "rank": 488,
    "ticker": "BEN",
-   "mcap": 160.87,
+   "mcap": 161.18,
    "sbuy": 0,
    "buy": 8,
    "hold": 16,
@@ -7321,14 +7321,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 31.39,
+   "price": 31.45,
    "tp": 37.21,
-   "upside": 18.5
+   "upside": 18.3
   },
   {
    "rank": 489,
    "ticker": "MO",
-   "mcap": 1287.83,
+   "mcap": 1290.16,
    "sbuy": 0,
    "buy": 6,
    "hold": 12,
@@ -7336,14 +7336,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 77.42,
-   "tp": 74.86,
-   "upside": -3.3
+   "price": 77.56,
+   "tp": 75.43,
+   "upside": -2.7
   },
   {
    "rank": 490,
    "ticker": "GRMN",
-   "mcap": 550.55,
+   "mcap": 551.94,
    "sbuy": 0,
    "buy": 6,
    "hold": 10,
@@ -7351,14 +7351,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 285.71,
+   "price": 286.43,
    "tp": 300.75,
-   "upside": 5.3
+   "upside": 5.0
   },
   {
    "rank": 491,
    "ticker": "ED",
-   "mcap": 438.33,
+   "mcap": 437.18,
    "sbuy": 0,
    "buy": 6,
    "hold": 18,
@@ -7366,14 +7366,14 @@
    "ssell": 8,
    "change": 0,
    "new": false,
-   "price": 118.09,
+   "price": 117.78,
    "tp": 114.32,
-   "upside": -3.2
+   "upside": -2.9
   },
   {
    "rank": 492,
    "ticker": "PAYX",
-   "mcap": 401.97,
+   "mcap": 405.53,
    "sbuy": 0,
    "buy": 6,
    "hold": 32,
@@ -7381,14 +7381,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 112.92,
-   "tp": 118.73,
-   "upside": 5.1
+   "price": 113.92,
+   "tp": 118.5,
+   "upside": 4.0
   },
   {
    "rank": 493,
    "ticker": "VRSN",
-   "mcap": 307.11,
+   "mcap": 308.0,
    "sbuy": 0,
    "buy": 6,
    "hold": 2,
@@ -7396,14 +7396,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 342.37,
+   "price": 343.37,
    "tp": 347.4,
-   "upside": 1.5
+   "upside": 1.2
   },
   {
    "rank": 494,
    "ticker": "SWK",
-   "mcap": 151.92,
+   "mcap": 152.4,
    "sbuy": 0,
    "buy": 6,
    "hold": 23,
@@ -7411,14 +7411,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 102.17,
+   "price": 102.49,
    "tp": 115.73,
-   "upside": 13.3
+   "upside": 12.9
   },
   {
    "rank": 495,
    "ticker": "FDS",
-   "mcap": 109.45,
+   "mcap": 110.27,
    "sbuy": 0,
    "buy": 6,
    "hold": 19,
@@ -7426,14 +7426,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 310.44,
+   "price": 312.78,
    "tp": 317.18,
-   "upside": 2.2
+   "upside": 1.4
   },
   {
    "rank": 496,
    "ticker": "DVA",
-   "mcap": 103.89,
+   "mcap": 104.07,
    "sbuy": 0,
    "buy": 6,
    "hold": 6,
@@ -7441,14 +7441,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 165.17,
+   "price": 165.46,
    "tp": 220.86,
-   "upside": 33.7
+   "upside": 33.5
   },
   {
    "rank": 497,
    "ticker": "GWW",
-   "mcap": 670.92,
+   "mcap": 666.25,
    "sbuy": 0,
    "buy": 5,
    "hold": 30,
@@ -7456,9 +7456,9 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 1433.16,
+   "price": 1423.18,
    "tp": 1493.5,
-   "upside": 4.2
+   "upside": 4.9
   },
   {
    "rank": 498,
@@ -7478,7 +7478,7 @@
   {
    "rank": 499,
    "ticker": "AWK",
-   "mcap": 306.2,
+   "mcap": 306.08,
    "sbuy": 0,
    "buy": 4,
    "hold": 16,
@@ -7486,14 +7486,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 153.79,
+   "price": 153.73,
    "tp": 142.8,
    "upside": -7.1
   },
   {
    "rank": 500,
    "ticker": "ATO",
-   "mcap": 284.17,
+   "mcap": 283.91,
    "sbuy": 0,
    "buy": 4,
    "hold": 24,
@@ -7501,14 +7501,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 166.95,
+   "price": 166.8,
    "tp": 183.18,
-   "upside": 9.7
+   "upside": 9.8
   },
   {
    "rank": 501,
    "ticker": "NTRS",
-   "mcap": 283.52,
+   "mcap": 283.47,
    "sbuy": 0,
    "buy": 4,
    "hold": 24,
@@ -7516,14 +7516,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 156.54,
+   "price": 156.51,
    "tp": 179.07,
    "upside": 14.4
   },
   {
    "rank": 502,
    "ticker": "WRB",
-   "mcap": 278.12,
+   "mcap": 278.27,
    "sbuy": 0,
    "buy": 4,
    "hold": 18,
@@ -7531,14 +7531,14 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 74.86,
+   "price": 74.9,
    "tp": 70.88,
-   "upside": -5.3
+   "upside": -5.4
   },
   {
    "rank": 503,
    "ticker": "CINF",
-   "mcap": 277.16,
+   "mcap": 278.13,
    "sbuy": 0,
    "buy": 4,
    "hold": 12,
@@ -7546,14 +7546,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 180.55,
+   "price": 181.18,
    "tp": 192.83,
-   "upside": 6.8
+   "upside": 6.4
   },
   {
    "rank": 504,
    "ticker": "SWKS",
-   "mcap": 184.22,
+   "mcap": 185.58,
    "sbuy": 0,
    "buy": 4,
    "hold": 40,
@@ -7561,14 +7561,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 78.44,
+   "price": 79.02,
    "tp": 79.94,
-   "upside": 1.9
+   "upside": 1.2
   },
   {
    "rank": 505,
    "ticker": "IT",
-   "mcap": 110.55,
+   "mcap": 110.17,
    "sbuy": 0,
    "buy": 4,
    "hold": 20,
@@ -7576,14 +7576,14 @@
    "ssell": 4,
    "change": 0,
    "new": false,
-   "price": 175.25,
+   "price": 174.64,
    "tp": 197.92,
-   "upside": 12.9
+   "upside": 13.3
   },
   {
    "rank": 506,
    "ticker": "BRK-B",
-   "mcap": 12488.77,
+   "mcap": 12517.45,
    "sbuy": 0,
    "buy": 2,
    "hold": 4,
@@ -7591,14 +7591,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 587.84,
+   "price": 589.19,
    "tp": 564.67,
-   "upside": -3.9
+   "upside": -4.2
   },
   {
    "rank": 507,
    "ticker": "ITW",
-   "mcap": 798.91,
+   "mcap": 802.98,
    "sbuy": 0,
    "buy": 2,
    "hold": 21,
@@ -7606,9 +7606,9 @@
    "ssell": 3,
    "change": 0,
    "new": false,
-   "price": 281.11,
+   "price": 282.54,
    "tp": 287.83,
-   "upside": 2.4
+   "upside": 1.9
   },
   {
    "rank": 508,
@@ -7628,7 +7628,7 @@
   {
    "rank": 509,
    "ticker": "ADM",
-   "mcap": 294.55,
+   "mcap": 298.59,
    "sbuy": 0,
    "buy": 2,
    "hold": 20,
@@ -7636,14 +7636,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 61.89,
+   "price": 62.74,
    "tp": 76.2,
-   "upside": 23.1
+   "upside": 21.5
   },
   {
    "rank": 510,
    "ticker": "HPQ",
-   "mcap": 291.79,
+   "mcap": 289.66,
    "sbuy": 0,
    "buy": 2,
    "hold": 19,
@@ -7651,14 +7651,14 @@
    "ssell": 7,
    "change": 0,
    "new": false,
-   "price": 32.94,
+   "price": 32.7,
    "tp": 27.85,
-   "upside": -15.5
+   "upside": -14.8
   },
   {
    "rank": 511,
    "ticker": "TPL",
-   "mcap": 192.56,
+   "mcap": 194.6,
    "sbuy": 0,
    "buy": 2,
    "hold": 0,
@@ -7666,14 +7666,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 279.17,
+   "price": 282.13,
    "tp": 319.0,
-   "upside": 14.3
+   "upside": 13.1
   },
   {
    "rank": 512,
    "ticker": "NVR",
-   "mcap": 128.51,
+   "mcap": 128.2,
    "sbuy": 0,
    "buy": 2,
    "hold": 6,
@@ -7681,14 +7681,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 4857.21,
+   "price": 4845.34,
    "tp": 6229.67,
-   "upside": 28.3
+   "upside": 28.6
   },
   {
    "rank": 513,
    "ticker": "LULU",
-   "mcap": 103.8,
+   "mcap": 106.92,
    "sbuy": 0,
    "buy": 2,
    "hold": 59,
@@ -7696,14 +7696,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 96.18,
+   "price": 99.08,
    "tp": 95.0,
-   "upside": -1.2
+   "upside": -4.1
   },
   {
    "rank": 514,
    "ticker": "ERIE",
-   "mcap": 132.84,
+   "mcap": 133.19,
    "sbuy": 0,
    "buy": 1,
    "hold": 0,
@@ -7711,14 +7711,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 254.04,
+   "price": 254.71,
    "tp": null,
    "upside": null
   },
   {
    "rank": 515,
    "ticker": "PRU",
-   "mcap": 381.76,
+   "mcap": 384.02,
    "sbuy": 0,
    "buy": 0,
    "hold": 28,
@@ -7726,14 +7726,14 @@
    "ssell": 2,
    "change": 0,
    "new": false,
-   "price": 111.3,
+   "price": 111.96,
    "tp": 114.69,
-   "upside": 3.0
+   "upside": 2.4
   },
   {
    "rank": 516,
    "ticker": "PTC",
-   "mcap": 214.72,
+   "mcap": 214.73,
    "sbuy": 0,
    "buy": 0,
    "hold": 34,
@@ -7741,14 +7741,14 @@
    "ssell": 0,
    "change": 0,
    "new": false,
-   "price": 196.94,
+   "price": 196.95,
    "tp": 201.71,
    "upside": 2.4
   },
   {
    "rank": 517,
    "ticker": "TROW",
-   "mcap": 202.92,
+   "mcap": 202.42,
    "sbuy": 0,
    "buy": 0,
    "hold": 20,
@@ -7756,9 +7756,9 @@
    "ssell": 6,
    "change": 0,
    "new": false,
-   "price": 95.12,
+   "price": 94.89,
    "tp": 100.93,
-   "upside": 6.1
+   "upside": 6.4
   }
  ]
 }
